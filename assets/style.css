@@ -163,8 +163,9 @@ tr.total td{font-weight:700; border-top:2px solid var(--ink)}
 @media (max-width:640px){
   .cg-row{grid-template-columns:1fr; min-width:0}
   .cg-name{padding-bottom:0}
-  .cg-track{height:42px}
-  .cg-bar{left:0 !important; right:0; width:auto !important}
+  .cg-track{height:auto}
+  .cg-bar{position:relative; left:auto !important; right:auto; width:100% !important; height:auto; white-space:normal; overflow:visible; padding:8px 12px}
+  .cg-bar .ms{white-space:normal}
 }
 .panel{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px}
 .panel h2{margin-top:0; font-size:1.25rem}
