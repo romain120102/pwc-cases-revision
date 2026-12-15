@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S1 · Purchase price allocation — PwC cases</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-chap="1">
+<div class="layout">
+<aside class="toc" aria-label="Sections"></aside>
+<main>
+
+<header class="chap-head">
+  <div class="eyebrow">Session 1 · IFRS 3</div>
+  <h1>Purchase price allocation</h1>
+  <p class="lede">After a 100% acquisition, the price is not left as one lump of goodwill. You split it onto identifiable assets at fair value. What is left is goodwill. The Colrate case is the numerical.</p>
+  <div class="legend"><span class="chip key">Must know</span><span class="chip ex">Case</span><span class="chip fr">Français</span><span class="chip trap">Trap</span><span class="chip mi">Good to know</span><span class="chip exo">Exercise</span></div>
+</header>
+
+<div class="box fr"><span class="tag">Ce que l'examen te demande</span>
+  <p>Trois gestes. <strong>1.</strong> Calculer le prix à allouer (cash + earn-out actualisé). <strong>2.</strong> Dire quels actifs sortent du goodwill, avec quelle méthode, et en calculer un (la marque, relief from royalty). <strong>3.</strong> Goodwill résiduel, puis l'impact sur l'EBIT des années suivantes. Le TRI se choisit parmi trois taux : tu dois savoir lequel et pourquoi, pas le recalculer à la main en entier.</p>
+</div>
+
+<h2 id="bridge">The bridge, in one picture</h2>
+<div class="box key"><span class="tag">Must know · the only chain</span>
+  <p class="formula">Consideration − book net assets = excess<br>Excess − fair value of identified assets = <span class="hl">residual goodwill</span></p>
+  <p>Goodwill is <strong>not amortised</strong>. It is tested for impairment every year. Finite-life intangibles are amortised. Indefinite-life intangibles (often brands) are not amortised, but they are tested too.</p>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 720 118" role="img" aria-label="From price to goodwill">
+  <g font-family="Segoe UI" font-size="13" text-anchor="middle">
+    <rect x="8" y="28" width="150" height="62" rx="8" fill="#14213D"/><text x="83" y="54" fill="#fff" font-weight="700">Price 647</text><text x="83" y="74" fill="#FF8A98" font-size="11">cash + earn-out</text>
+    <text x="176" y="64" fill="#3D348B" font-weight="700">−</text>
+    <rect x="192" y="28" width="150" height="62" rx="8" fill="#EAF0FD" stroke="#2F5DD3"/><text x="267" y="54" fill="#14213D" font-weight="700">Book net assets</text><text x="267" y="74" fill="#3B4663" font-size="11">200</text>
+    <text x="360" y="64" fill="#3D348B" font-weight="700">=</text>
+    <rect x="376" y="28" width="140" height="62" rx="8" fill="#FFF4DE" stroke="#C27803"/><text x="446" y="54" fill="#14213D" font-weight="700">Excess 447</text><text x="446" y="74" fill="#3B4663" font-size="11">preliminary goodwill</text>
+    <text x="534" y="64" fill="#3D348B" font-weight="700">−</text>
+    <rect x="550" y="18" width="160" height="82" rx="8" fill="#E7F6EE" stroke="#1B8A5A"/><text x="630" y="42" fill="#14213D" font-weight="700">Identified FV</text><text x="630" y="60" fill="#3B4663" font-size="11">brands, patents,</text><text x="630" y="76" fill="#3B4663" font-size="11">software = 371</text>
+  </g>
+</svg>
+<figcaption>Residual goodwill in the correction is 76. Every box above is a number you can rebuild.</figcaption>
+</figure>
+
+<h2 id="steps">Three steps, and who sits in the room</h2>
+<div class="flow">
+  <div class="step"><b>Understand the deal</b>Why they bought, what creates value, the price (stake, earn-out), closing date.</div>
+  <div class="step"><b>Identify and value</b>Which assets meet IFRS 3, which method, fair value, useful life, P&amp;L impact.</div>
+  <div class="step"><b>Goodwill</b>What is left, does it make sense, allocate it to CGUs, auditors review.</div>
+</div>
+<div class="box mi"><span class="tag">Good to know</span><p>Management and the auditors are in every step. The PPA does not change whether the deal was a good idea. It changes the profit you will publish after the deal, because extra amortisation appears.</p></div>
+
+<h2 id="price">1 · The price to allocate</h2>
+<div class="box key"><span class="tag">Must know</span>
+  <ul>
+    <li>Measurement date = <strong>closing</strong>, not signing.</li>
+    <li>Consideration = fair value of any stake already held + price of the stake bought + fair value of non-controlling interests.</li>
+    <li><strong>Acquisition costs are expensed.</strong> They are not part of the price (IFRS 3).</li>
+    <li>An earn-out is included at fair value: amount × probability × discount to closing date. It sits as a liability.</li>
+  </ul>
+</div>
+<div class="box trap"><span class="tag">Trap · earn-out can be salary</span>
+  <p>If the payment is really for staying and working (presence condition, amount looks like remuneration, compared with normal pay), it is a <strong>staff cost after the deal</strong>, not part of the purchase price. In Colrate the correction treats the €54m as consideration: the beneficiaries are former shareholders, and the hurdle is an EBITDA target, not a salary.</p>
+</div>
+
+<h2 id="wacc">2 · WACC, because you discount with it</h2>
+<div class="box key"><span class="tag">Must know · Colrate, rebuild this</span>
+  <p class="formula">Cost of equity = risk-free + beta × market premium + size premium<br>Cost of debt after tax = (risk-free + spread) × (1 − tax)<br>WACC = Ke × equity weight + Kd after tax × gearing</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>Piece</th><th class="num">Input</th><th>Result</th></tr>
+    <tr><td>Ke</td><td class="num">1.5% + 0.90 × 6.5% + 1.0%</td><td><strong>8.35%</strong></td></tr>
+    <tr><td>Kd pre-tax</td><td class="num">1.5% + 2.1% spread</td><td><strong>3.60%</strong></td></tr>
+    <tr><td>Kd after tax</td><td class="num">3.60% × (1 − 25.9%)</td><td><strong>2.67%</strong></td></tr>
+    <tr><td>Weights</td><td class="num">gearing 25%</td><td>equity 75%, debt 25%</td></tr>
+    <tr class="total"><td>WACC</td><td class="num">8.35% × 0.75 + 2.67% × 0.25</td><td><strong>6.93% → use 7.0%</strong></td></tr>
+  </table></div>
+</div>
+<div class="box fr"><span class="tag">À l'écrit</span>
+  <p>Gearing = part de la dette dans D+E. Ici 25%, donc l'equity pèse 75%, pas 25%. Le 7% arrondi est le taux du cours : earn-out, marque, et comparaison avec le TRI.</p>
+</div>
+
+<h2 id="irr">3 · IRR against the WACC</h2>
+<div class="box key"><span class="tag">Must know · the choice is 9.12%</span>
+  <p>The IRR is the discount rate that makes the DCF equity value <strong>equal to the price paid</strong>. You build it from the acquisition business plan. <strong>Buyer-specific synergies stay out</strong>, because fair value is a market-participant value.</p>
+  <p>Colrate choices: 5.82%, 7.75%, <strong>9.12%</strong>. The goal-seek answer is <strong>9.12%</strong>. WACC is 7%. The plan, if it happens, earns more than the cost of capital at this price. If the IRR had been below the WACC, the price would be too high for that plan.</p>
+</div>
+<div class="box ex"><span class="tag">Example · build one year of free cash flow (N+1)</span>
+  <p>You will not goal-seek five years by hand. You must be able to build <em>one</em> year, because that is a short numerical.</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>N+1, €m</th><th class="num">Amount</th><th>Where it comes from</th></tr>
+    <tr><td>EBITDA</td><td class="num">111.93</td><td>Business plan</td></tr>
+    <tr><td>Depreciation</td><td class="num">(31.00)</td><td>Business plan</td></tr>
+    <tr><td>EBIT</td><td class="num">80.93</td><td></td></tr>
+    <tr><td>Tax 25.9%</td><td class="num">(20.96)</td><td>80.93 × 0.259</td></tr>
+    <tr><td>NOPAT</td><td class="num">59.97</td><td></td></tr>
+    <tr><td>+ Depreciation</td><td class="num">31.00</td><td>non-cash</td></tr>
+    <tr><td>− Capex</td><td class="num">(45.00)</td><td>business plan (use 2.7% of sales only in the terminal year)</td></tr>
+    <tr><td>− Rise in NWC</td><td class="num">(12.36)</td><td>16.48% × (1,125 − 1,050)</td></tr>
+    <tr class="total"><td>Free cash flow</td><td class="num">33.61</td><td>same figure as the correction</td></tr>
+  </table></div>
+  <p class="formula">FCF = NOPAT + depreciation − capex − ΔNWC<br>NWC / sales stays at year N: 173 / 1,050 = <span class="hl">16.5%</span>. Year N is normative, and there is no projected balance sheet.<br>Terminal value = FCF of the grown year / (IRR − 2%). Discount it with the same mid-year factor as year N+5.</p>
+</div>
+<div class="box fr"><span class="tag">Mid-year, en une phrase</span>
+  <p>Le cash de l'année n'arrive pas le 31 décembre. On actualise à 0,5 an, 1,5 an, 2,5 ans… Facteur = 1 / (1+r)<sup>n−0,5</sup>. Si tu mets 1 an au lieu de 0,5 pour la première année, le cours dit que c'est encore acceptable. Reste cohérent.</p>
+</div>
+
+<h2 id="identify">4 · What you are allowed to lift out of goodwill</h2>
+<div class="box key"><span class="tag">Must know · IFRS 3 recognition test</span>
+  <p>An intangible is identifiable if it meets <strong>one</strong> of these:</p>
+  <ul>
+    <li><strong>Contractual or legal</strong> — it comes from a contract or a legal right, even if you cannot sell it separately.</li>
+    <li><strong>Separable</strong> — you could sell, transfer, licence, rent or exchange it, alone or with a related contract.</li>
+  </ul>
+  <p>Fair value (IFRS 13) is the price to sell the asset in an orderly transaction between market participants. <strong>The buyer's private plans are ignored.</strong></p>
+</div>
+<div class="cols">
+  <div class="card accent"><h4>Marketing</h4><p>Trademarks, trade names, domain names.</p></div>
+  <div class="card accent"><h4>Customers</h4><p>Customer lists, backlog, contracts, non-contractual relationships.</p></div>
+  <div class="card accent"><h4>Contracts</h4><p>Licences, leases, franchises, permits, use rights.</p></div>
+  <div class="card accent"><h4>Technology</h4><p>Patents, software, databases, unpatented technology, trade secrets.</p></div>
+</div>
+<div class="box ex"><span class="tag">Colrate · what to name</span>
+  <ul>
+    <li><strong>Colrate brand</strong> (toothpaste) and <strong>Palmoline brand</strong> (soap). Not on the target's balance sheet. Still recognised.</li>
+    <li><strong>Patents</strong> on the processes. Legal criterion.</li>
+    <li><strong>Customer relationships</strong> with the supermarkets. Name them. The case gives no fair value, so they are not in the goodwill arithmetic.</li>
+    <li><strong>Order-and-stock software.</strong> The buyer wants to replace it. You still recognise it if a market participant would pay. Life can be short because of how it will be used. The case gives €10m and a 1-year life.</li>
+    <li><strong>Tangible assets</strong> (PPE net book €295m): revalue if fair value differs. No fair value is given, so no step-up in the correction.</li>
+  </ul>
+</div>
+<div class="box trap"><span class="tag">Trap · what stays inside goodwill</span>
+  <p>Assembled workforce, general know-how, "the going concern". They fail the test. They explain the residual, they are not a separate line. Also: do not use the buyer's ERP plan to give the software a fair value of zero. Intention affects useful life, not the market price.</p>
+</div>
+<div class="box mi"><span class="tag">By industry, if they ask "what is core"</span>
+  <p>Consumer and luxury: brands, franchise rights, customer and supplier contracts, process know-how. Banking: brands, customer relationships, core deposits. Healthcare: patents and product rights. Media: artistic rights, broadcast licences. Telecom: licences and the installed base.</p>
+</div>
+<div class="vs">
+  <div><h4>More intangibles, less goodwill</h4><p>More amortisation. Less impairment risk. Profit is more predictable.</p></div>
+  <div><h4>More goodwill, fewer intangibles</h4><p>Less amortisation. A bigger annual impairment test. Profit can jump if the test fails.</p></div>
+</div>
+
+<h2 id="methods">5 · Three ways to value, and which asset uses which</h2>
+<div class="tbl-wrap"><table>
+  <tr><th>Approach</th><th>Idea</th><th>Use it for</th><th>Weakness</th></tr>
+  <tr><td><strong>Market</strong></td><td>Price of a comparable sale</td><td>Rare: some licences, domains, trademarks</td><td>Truly comparable deals are scarce</td></tr>
+  <tr><td><strong>Cost</strong></td><td>What it would cost to replace it, minus obsolescence</td><td>Internal-use software, machines. Assets that do not throw off their own cash</td><td>Hard when the asset is old and the cost trail is gone</td></tr>
+  <tr><td><strong>Income</strong></td><td>Present value of the cash the asset earns, or of the cost you avoid by owning it</td><td>Brands, patents, customers. The default</td><td>Needs a forecast and a rate</td></tr>
+</table></div>
+<div class="box key"><span class="tag">Must know · which method on Colrate</span>
+  <ul>
+    <li>Brands → <strong>relief from royalty</strong> (income). Royalty rates exist in the market.</li>
+    <li>Patents → relief from royalty, or excess earnings if the patent drives a distinct margin.</li>
+    <li>Customer relationships → <strong>multi-period excess earnings</strong>, with an attrition rate.</li>
+    <li>Internal software → <strong>cost</strong> (depreciated replacement cost).</li>
+    <li>PPE → market if there are transactions, otherwise cost.</li>
+  </ul>
+</div>
+
+<h3>Relief from royalty</h3>
+<div class="flow">
+  <div class="step"><b>Sales</b>Forecast the sales that use the asset.</div>
+  <div class="step"><b>Royalty</b>Arm's length rate from comparables. Drop the ones that are not comparable.</div>
+  <div class="step"><b>After tax</b>Royalty × (1 − tax).</div>
+  <div class="step"><b>Discount</b>WACC, mid-year, plus a terminal value if the life is indefinite.</div>
+</div>
+
+<h3>Excess earnings (customers)</h3>
+<div class="box key"><span class="tag">Must know · the steps, not the Mexican example line by line</span>
+  <ol>
+    <li>Forecast revenue of the <strong>existing</strong> customers only. Apply an <strong>attrition</strong> rate (they leave). You may grow the ones who stay.</li>
+    <li>Apply an operating margin, then tax. That is NOPAT.</li>
+    <li>Subtract <strong>contributory asset charges</strong>: a fair return on the other assets that help (PPE, working capital, workforce, brand). What remains belongs to the customer relationship.</li>
+    <li>Discount. Useful life is often the period that holds about 90% of the present value.</li>
+  </ol>
+  <p>In the slide example the attrition is 20% a year, the discount rate is 11.4% (asset-specific, not always the WACC), and a tax amortisation benefit grosses the value up (× 1.25 in that example). Remember the mechanism. The MXN figures are an illustration.</p>
+</div>
+
+<h2 id="lives">6 · Lives, and what hits profit</h2>
+<div class="tbl-wrap"><table>
+  <tr><th></th><th>Amortisation</th><th>Impairment</th></tr>
+  <tr><td>Goodwill</td><td>None</td><td>At least yearly, and if a trigger appears. Allocated to CGUs.</td></tr>
+  <tr><td>Indefinite life (brands here)</td><td>None</td><td>Same idea: yearly, plus a trigger.</td></tr>
+  <tr><td>Finite life</td><td>Over the remaining useful life</td><td>When a trigger appears.</td></tr>
+</table></div>
+<div class="box mi"><span class="tag">What drives the life</span>
+  <p>Expected use (including another management team), typical product cycle, technical or commercial obsolescence, stability of demand, competitor actions, the maintenance you must spend, and the legal term (a patent expiry, a lease end).</p>
+</div>
+<div class="box mi"><span class="tag">Goodwill, what the residual is made of</span>
+  <p>Three acceptable stories: expected improvement of the business, assets you were not allowed to recognise (workforce, know-how), and the part of synergies you still paid for. If the residual is huge and you cannot tell that story, the identification is incomplete.</p>
+</div>
+<div class="box mi"><span class="tag">Only if they ask · deferred tax</span>
+  <p>A step-up that is not deductible creates a deferred tax liability. That liability increases goodwill. The Colrate correction does <strong>not</strong> compute it. Do not add it unless the question mentions tax.</p>
+</div>
+
+<h2 id="colrate">The Colrate case, start to finish</h2>
+<div class="box ex"><span class="tag">The story in four lines</span>
+  <p>Practer &amp; Gringle, a washing-powder maker, buys 100% of Colrate Europe on <strong>1 January N+1</strong>. Colrate makes toothpaste (brand Colrate) and soap (brand Palmoline), sold in France and Europe for twenty years. Cash at closing <strong>€600m</strong>. Possible earn-out <strong>€54m</strong> in early N+3 for 5 key managers, if N+2 EBITDA is at least <strong>€115m</strong>. Few acquisition costs. Working capital at the end of N is normative. The buyer will replace Colrate's order software with its own ERP. Accounts under IFRS.</p>
+</div>
+
+<h3>a · Purchase price = 647.2</h3>
+<div class="tbl-wrap"><table>
+  <tr><th></th><th class="num">€m</th><th>Reason</th></tr>
+  <tr><td>Cash at closing</td><td class="num">600.0</td><td>Given</td></tr>
+  <tr><td>Earn-out, nominal</td><td class="num">54.0</td><td>Paid early N+3, so <strong>2 years</strong> after 1 Jan N+1</td></tr>
+  <tr><td>Probability</td><td class="num">100%</td><td>Business plan N+2 EBITDA is 120, above 115</td></tr>
+  <tr><td>Discount factor</td><td class="num">0.8734</td><td>1 / 1.07²</td></tr>
+  <tr><td>Earn-out, present value</td><td class="num">47.2</td><td>54 × 0.8734</td></tr>
+  <tr class="total"><td>Consideration</td><td class="num">647.2</td><td>600 + 47.2</td></tr>
+</table></div>
+<div class="box fr"><span class="tag">Le calcul que tu refais</span>
+  <p>54 / 1,07² = 47,2. Tu n'as pas le droit d'ajouter 54 tout rond : l'argent sort dans deux ans. Tu n'as pas le droit de mettre une probabilité de 50% : le business plan passe le seuil. Les frais d'acquisition, même s'ils existaient, ne s'ajoutent pas.</p>
+</div>
+
+<h3>b · IRR = 9.12%, WACC = 7%</h3>
+<p>Answer <strong>(iii) 9.12%</strong>. It is the rate at which the DCF equity value equals 647.2. It sits about 2 points above the 7% WACC, so the plan covers the cost of capital at the price paid. Synergies of Practer are not in that plan.</p>
+
+<h3>c · Royalty rate = 5%, brand = 285.8</h3>
+<div class="box key"><span class="tag">Which comparables you keep</span>
+  <div class="tbl-wrap"><table>
+    <tr><th>Brand</th><th>Product</th><th>Country</th><th class="num">Royalty</th><th>Keep?</th></tr>
+    <tr><td>Aquabreath</td><td>Toothpaste</td><td>Europe</td><td class="num">4.5%</td><td class="plus">Yes</td></tr>
+    <tr><td>OralF</td><td>Toothbrush</td><td>Europe</td><td class="num">5.0%</td><td class="minus">No · wrong product</td></tr>
+    <tr><td>Yazuku</td><td>Toothpaste</td><td>Japan</td><td class="num">2.0%</td><td class="minus">No · wrong market</td></tr>
+    <tr><td>Signel</td><td>Toothpaste</td><td>Europe</td><td class="num">5.5%</td><td class="plus">Yes</td></tr>
+  </table></div>
+  <p>Rate used = average of 4.5% and 5.5% = <strong>5%</strong>. Only on <strong>Colrate sales</strong>, not on Palmoline. Palmoline's brand is given at €50m.</p>
+</div>
+<div class="tbl-wrap"><table>
+  <tr><th>€m</th><th class="num">N+1</th><th class="num">N+2</th><th class="num">N+3</th><th class="num">N+4</th><th class="num">N+5</th><th class="num">After</th></tr>
+  <tr><td>Colrate sales</td><td class="num">365</td><td class="num">375</td><td class="num">390</td><td class="num">400</td><td class="num">404</td><td class="num">412.1</td></tr>
+  <tr><td>Royalty 5%</td><td class="num">18.3</td><td class="num">18.8</td><td class="num">19.5</td><td class="num">20.0</td><td class="num">20.2</td><td class="num">20.6</td></tr>
+  <tr><td>After tax × 0.741</td><td class="num">13.5</td><td class="num">13.9</td><td class="num">14.4</td><td class="num">14.8</td><td class="num">15.0</td><td class="num">15.3</td></tr>
+  <tr><td>Factor, 7% mid-year</td><td class="num">0.967</td><td class="num">0.903</td><td class="num">0.844</td><td class="num">0.789</td><td class="num">0.738</td><td class="num">0.738</td></tr>
+  <tr><td>Present value</td><td class="num">13.1</td><td class="num">12.6</td><td class="num">12.2</td><td class="num">11.7</td><td class="num">11.0</td><td class="num">225.2</td></tr>
+</table></div>
+<p>Terminal sales = 404 × 1.02 = 412.1. Terminal value = 15.3 / (0.07 − 0.02) = <strong>305.4</strong>, then × 0.738 = 225.2. Sum of the five years ≈ 60.6. <strong>Brand fair value = 60.6 + 225.2 = 285.8.</strong></p>
+<div class="box fr"><span class="tag">Si tu n'as le temps que pour N+1</span>
+  <p>365 × 5% = 18,25. Impôt 25,9% donc il reste 74,1% : 18,25 × 0,741 = 13,52. Actualisation un demi-an : 13,52 / √1,07 ≈ 13,1. Puis tu dis : même mécanique cinq ans, plus TV = redevance après impôt de l'année d'après / (7% − 2%), actualisée comme N+5. Total du corrigé : <strong>285,8</strong>.</p>
+</div>
+
+<h3>d · Goodwill = 76.4</h3>
+<div class="tbl-wrap"><table>
+  <tr><th></th><th class="num">€m</th></tr>
+  <tr><td>Consideration</td><td class="num">647.2</td></tr>
+  <tr><td>Book net assets at 31/12/N</td><td class="num">(200.0)</td></tr>
+  <tr><td>Excess</td><td class="num">447.2</td></tr>
+  <tr><td>Colrate brand</td><td class="num">(285.8)</td></tr>
+  <tr><td>Palmoline brand (given)</td><td class="num">(50.0)</td></tr>
+  <tr><td>Colrate patent (given)</td><td class="num">(15.0)</td></tr>
+  <tr><td>Palmoline patent (given)</td><td class="num">(10.0)</td></tr>
+  <tr><td>Software (given)</td><td class="num">(10.0)</td></tr>
+  <tr class="total"><td>Residual goodwill</td><td class="num">76.4</td></tr>
+</table></div>
+<p>Book equity in the balance sheet is 200. Use that, not the fixed assets alone. The 76 is workforce, know-how and the rest of the going concern.</p>
+
+<h3>e · Hit on EBIT</h3>
+<div class="tbl-wrap"><table>
+  <tr><th></th><th>Life</th><th class="num">N+1</th><th class="num">N+2</th><th class="num">N+3 to N+5</th></tr>
+  <tr><td>Brands 335.8</td><td>Indefinite</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+  <tr><td>Patents 25</td><td>5 years</td><td class="num">(5)</td><td class="num">(5)</td><td class="num">(5)</td></tr>
+  <tr><td>Software 10</td><td>1 year</td><td class="num">(10)</td><td class="num">0</td><td class="num">0</td></tr>
+  <tr class="total"><td>Extra charge</td><td></td><td class="num">(15)</td><td class="num">(5)</td><td class="num">(5)</td></tr>
+  <tr><td>EBIT before → after</td><td></td><td class="num">80.9 → 65.9</td><td class="num">87.0 → 82.0</td><td class="num">plan − 5</td></tr>
+</table></div>
+<div class="box trap"><span class="tag">Trap</span>
+  <p>One slide also mentions a one-year life for an inventory step-up. The correction does not compute one: no inventory fair value was given. Straight-line, no tax effect, unless the question adds it. Goodwill never appears in this P&amp;L table.</p>
+</div>
+
+<h2 id="selftest">Self-test</h2>
+<div class="quiz">
+<details><summary>What is excluded from the IFRS 3 consideration?</summary><div>Acquisition costs. They are expensed. Also an earn-out that is really remuneration for future service.</div></details>
+<details><summary>Colrate price to allocate?</summary><div>647.2 = 600 + 54 / 1.07². Probability 100% because N+2 EBITDA is 120 ≥ 115. Horizon 2 years.</div></details>
+<details><summary>WACC, and the IRR you pick?</summary><div>WACC 6.93% rounded to 7%. IRR 9.12%, the rate that equates the DCF equity value to the price. It is above the WACC.</div></details>
+<details><summary>Which two royalty comps, and the rate?</summary><div>Aquabreath 4.5% and Signel 5.5%, both toothpaste in Europe. Rate 5%. Drop the toothbrush and the Japanese brand.</div></details>
+<details><summary>Colrate brand, goodwill, N+1 extra amortisation?</summary><div>Brand 285.8. Goodwill 76.4. N+1 charge 15 (patents 5 + software 10). Brands: zero.</div></details>
+<details><summary>Customer relationships: which method? Software: which method?</summary><div>Customers: excess earnings, after contributory charges and attrition. Internal software: replacement cost. Brand: relief from royalty.</div></details>
+<details><summary>Why is NWC / sales frozen at 16.5%?</summary><div>173 / 1,050. The case says year-N working capital is normative, and there is no forecast balance sheet.</div></details>
+<details><summary>Name two things that stay in the 76 of goodwill.</summary><div>Workforce and general know-how (also going-concern and unpaid-for synergies). They are not identifiable.</div></details>
+</div>
+
+<h2 id="exercises">Exercises</h2>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 1</span><h3>Price, rate, assets</h3></div>
+  <div class="exo-body">
+    <p>Use only the Colrate facts. No spreadsheet.</p>
+    <ol>
+      <li>Consideration to allocate.</li>
+      <li>WACC from the parameters, unrounded then rounded.</li>
+      <li>Which IRR, and what the gap versus the WACC tells you.</li>
+      <li>List the assets you revalue, and one asset you refuse to recognise separately.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>647.2 · WACC 6.93% → 7% · IRR 9.12%, about 2 points above the WACC, so the plan returns more than the cost of capital at this price · Recognise both brands, both patents, the software, and name the customer relationships. PPE only if a fair value is given. Refuse the workforce.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Earn-out : seuil atteint dans le BP → probabilité 100%. Échéance début N+3 = 2 ans. 54 / 1,07² = 47,2. Plus le cash 600.</li>
+          <li>Ke = 1,5 + 0,9×6,5 + 1 = 8,35. Kd = (1,5+2,1)×(1−0,259) = 2,67. WACC = 8,35×0,75 + 2,67×0,25 = 6,93, arrondi 7.</li>
+          <li>Tu ne recalcules pas le TRI. Tu dis : c'est le taux qui égale la valeur DCF au prix payé, le corrigé donne 9,12%, et 9,12 &gt; 7.</li>
+          <li>Critère légal (marques, brevets) ou séparable (logiciel, relations clients). La masse salariale échoue aux deux.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 2</span><h3>Brand, goodwill, profit</h3></div>
+  <div class="exo-body">
+    <p>Royalty comparables are the four in the case. Other fair values are given: Palmoline brand 50, patents 15 and 10, software 10. Book equity 200. Brands indefinite, patents 5 years, software 1 year. N+1 EBIT before the PPA is 80.9.</p>
+    <ol>
+      <li>Pick the royalty rate and say what you rejected.</li>
+      <li>Compute the N+1 after-tax royalty and its present value (half a year, 7%).</li>
+      <li>State the brand total from the correction and finish the goodwill.</li>
+      <li>N+1 EBIT after the PPA.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>5%, rejecting OralF (toothbrush) and Yazuku (Japan). N+1: 365 × 5% × (1−0.259) = 13.52, divided by 1.07^0.5 ≈ 13.1. Brand 285.8. Excess 647.2 − 200 = 447.2. Identified 285.8+50+15+10+10 = 370.8. Goodwill 76.4. EBIT 80.9 − 15 = 65.9.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Même produit, même zone. La moyenne de 4,5 et 5,5 est 5. Tu n'appliques le 5% qu'aux ventes Colrate, pas à Palmoline.</li>
+          <li>L'impôt se déduit avant d'actualiser. Oublier l'impôt est l'erreur classique.</li>
+          <li>La TV du corrigé est déjà dans les 285,8. Tu n'as pas à la réinventer si on te donne le total, mais tu dois savoir l'écrire : redevance après impôt × 1,02 / (0,07−0,02), actualisée comme N+5.</li>
+          <li>Amortissement = juste valeur / durée. Marque : durée infinie → 0. Brevets 25/5 = 5. Logiciel 10/1 = 10. Total 15, seulement en N+1 pour le logiciel.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

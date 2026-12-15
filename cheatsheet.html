@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheat sheet — PwC cases</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="cheat" class="cheat">
+<div class="layout">
+<main>
+
+<header class="chap-head">
+  <div class="eyebrow">Last pass · 17 Dec 2026 · 1 hour · calculator yes · documents no</div>
+  <h1>One page before you walk in</h1>
+  <p class="lede">Formulas and the two cases. If a number is here, it is the correction, not a rounded guess.</p>
+</header>
+
+<h2 id="price">The price</h2>
+<p class="formula">Purchase price = Adjusted EV − adjusted net debt + (WC delivered − target WC)<br>Adjusted net debt = reported debt + debt-like − free cash<br>EV = multiple × adjusted EBITDA &nbsp; or &nbsp; a DCF<br>An EBITDA euro is worth the multiple. A debt euro is worth one.</p>
+<p>Never twice. Debt or working capital, not both. If the cost is already in the EBITDA you multiply, do not deduct the liability again.</p>
+
+<h2 id="s1">S1 · Colrate PPA</h2>
+<p class="formula">Ke = 1.5% + 0.90 × 6.5% + 1% = 8.35%<br>Kd after tax = (1.5% + 2.1%) × (1 − 25.9%) = 2.67%<br>WACC = 8.35% × 75% + 2.67% × 25% = 6.93% → <span class="hl">7%</span><br>Price = 600 + 54 / 1.07² = 600 + 47.2 = <span class="hl">647.2</span> &nbsp;(N+2 EBITDA 120 ≥ 115, so probability 100%, 2 years)<br>FCF = NOPAT + depreciation − capex − ΔNWC &nbsp;·&nbsp; NWC/sales = 173/1,050 = 16.5%<br>IRR to pick: <span class="hl">9.12%</span>, above the WACC. Synergies stay out.<br>Royalty 5% (Aquabreath 4.5 and Signel 5.5 only). Brand <span class="hl">285.8</span>. Goodwill <span class="hl">76.4</span>.<br>N+1 extra charge 15 (patents 5 + software 10). Brands 0. EBIT 80.9 → 65.9.</p>
+<p>Identifiable = legal/contractual <strong>or</strong> separable. Workforce stays in goodwill. Buyer's plan does not set fair value. Acquisition costs are expensed. Methods: brand = royalty, customers = excess earnings, internal software = cost.</p>
+
+<h2 id="s2">S2 · US GAAP vs IFRS</h2>
+<div class="tbl-wrap"><table>
+  <tr><th>Topic</th><th>Remember</th></tr>
+  <tr><td>NCI</td><td>US fair value only. IFRS: fair value or share of net assets</td></tr>
+  <tr><td>Contingent asset in a deal</td><td>US: yes if FV measurable. IFRS: no</td></tr>
+  <tr><td>Pushdown</td><td>US: optional. IFRS: no</td></tr>
+  <tr><td>Actuarial gains</td><td>US: P&amp;L now, or OCI + corridor. IFRS: OCI only</td></tr>
+  <tr><td>Past service</td><td>US: OCI then amortise. IFRS: all in P&amp;L now</td></tr>
+  <tr><td>"Probable"</td><td>US ~75–80%. IFRS &gt; 50%</td></tr>
+  <tr><td>R&amp;D</td><td>US expense (software exceptions). IFRS capitalises development if all 6 tests. IPR&amp;D: US only in a business combination</td></tr>
+  <tr><td>Leases</td><td>US still finance vs operating. IFRS 16: one model. Low value ~$5,000 is IFRS only</td></tr>
+  <tr><td>PPE</td><td>No US revaluation. No US impairment reversal. US step 1 uses undiscounted cash flows</td></tr>
+  <tr><td>Grant / cheap loan</td><td>IFRS imputes market interest, the gap is a grant. US does not, on a government rate</td></tr>
+</table></div>
+<p class="formula">Lease: finance if any one of ownership, certain purchase option, term ≥ 75% of life, PV ≥ 90% of FV, specialised asset.<br>Class example: 5/6 = 83%, 4,825/5,000 = 96.5% → finance. PV = payment × (1+r) × [1−(1+r)<sup>−n</sup>] / r<br>PPP: 100,000 at 1% vs market 5% → liability 92,562, grant <span class="hl">7,438</span> under IFRS only.</p>
+<p>Six development tests: feasible, intended, usable or saleable, probable benefits, resources, measurable.</p>
+
+<h2 id="s3">S3 · Data</h2>
+<p class="formula">Churn = lost / opening &nbsp;·&nbsp; Retention = 1 − churn &nbsp;·&nbsp; LTV ≈ annual margin / churn<br>Closing ARR = opening + new + expansion − contraction − churn<br>NRR = (opening + expansion − contraction − churn) / opening &nbsp;·&nbsp; new logos are out<br>Volume = (Q1−Q0)×P0 &nbsp;·&nbsp; Price = (P1−P0)×Q0 &nbsp;·&nbsp; Cross = (P1−P0)×(Q1−Q0)<br>Run-rate adjustment = mature margin − margin actually booked</p>
+<p>Order of work: extract → transform (keep a trail) → one flat file and a star model → reconcile to the accounts → then the chart. Alteryx / Power Query prepare. Power Pivot models. Excel / Power BI show. Run-rate and PVM are inputs to adjusted EBITDA. Like-for-like is not an annualisation.</p>
+
+<h2 id="s4">S4 · Due diligence and KM</h2>
+<p>Three EBITDA buckets: <strong>accounting</strong> (policy, error, cut-off, item booked in the wrong place), <strong>recurrence</strong> (will not happen again), <strong>sustainability</strong> (scope: full year, disposal, lost customer, new law). QoE is judgement.</p>
+<p>ABC FY22: 22.2 − 0.7 + 0.3 + 0.2 + 0.8 − 0.4 = <strong>22.4</strong>. FY23B: 25.2 − 0.3 + 0.7 − 0.2 = <strong>25.4</strong>.</p>
+<p>Buyer widens debt and narrows cash. Seller does the opposite. Locked box = price frozen, no leakage. Completion accounts = true-up at closing. Buyer wants a high WC target.</p>
+<div class="tbl-wrap"><table>
+  <tr><th>KM</th><th>Do this</th></tr>
+  <tr><td>Prime Macron</td><td>Add back only the excess over a normal bonus, in the year it was booked</td></tr>
+  <tr><td>DPO 90 vs 60</td><td>Debt-like. Excess payables = balance × (1 − 60/90)</td></tr>
+  <tr><td>Factoring €2m, with recourse</td><td>Receivables back into debt. Fees out of EBITDA</td></tr>
+  <tr><td>CFO recruitment €50k</td><td>Add back the fee, not the salary</td></tr>
+  <tr><td>Pension €250k off BS</td><td>Debt-like. Do not also keep the full annual cost in EBITDA</td></tr>
+  <tr><td>Tax loss, one year</td><td>Cash-like, discounted, only if that entity can use it</td></tr>
+  <tr><td>VAT credit €100k, recurring</td><td>Nothing. It is normal WC</td></tr>
+  <tr><td>CIR €100k in tax</td><td>Into EBITDA, plus</td></tr>
+  <tr><td>CVAE €70k in tax</td><td>Buy-side: into EBITDA, minus</td></tr>
+  <tr><td>Fire, cost 2, insurance 5</td><td>EBITDA −3 net</td></tr>
+  <tr><td>Licence €50k, product dying</td><td>Add back the fee and remove the product margin</td></tr>
+  <tr><td>NEY, 30 Sept, EBITDA 2</td><td>+2 × 8/12 = +1.33, and pro forma the old years</td></tr>
+  <tr><td>Restructuring 2, half cash</td><td>Add back the expense if one-off. Unpaid cash is debt-like, not both</td></tr>
+</table></div>
+
+<h2 id="hour">How to spend the hour</h2>
+<ol>
+  <li>Read the paper once. Mark every number you can compute in under two minutes. Do those first.</li>
+  <li>On an open question: name the bucket, write the formula, write the number, write the sign, write the double-count you refused.</li>
+  <li>On a GAAP question: US rule, IFRS rule, what it does to profit or to the balance sheet.</li>
+  <li>If a multiple is in the question, adjust EBITDA before you multiply.</li>
+</ol>
+
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
