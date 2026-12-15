@@ -14,296 +14,177 @@
 <header class="chap-head">
   <div class="eyebrow">Session 2</div>
   <h1>US GAAP vs IFRS</h1>
-  <p class="lede">The standards converged on several topics and still disagree on the ones below. For each row, learn the difference and the consequence on the balance sheet or the profit. Three calculations were done in class: the lease, the government loan, and the true/false on impairment.</p>
-  <div class="legend"><span class="chip key">Must know</span><span class="chip ex">Example</span><span class="chip fr">Français</span><span class="chip trap">Trap</span><span class="chip mi">Good to know</span></div>
+  <p class="lede">For each topic: the US rule, the IFRS rule, then the effect on profit or on the balance sheet. Three calculations were done in class. The exercises at the bottom are new numbers in the same form.</p>
+  <div class="legend"><span class="chip key">Must know</span><span class="chip ex">Example</span><span class="chip fr">Français</span><span class="chip trap">Trap</span></div>
 </header>
 
 <div class="box fr"><span class="tag">Comment répondre</span>
-  <p>Une question ouverte veut trois choses : la règle US, la règle IFRS, puis la conséquence (au bilan, au résultat, ou au cash-flow). Une question chiffrée ici se limite au classement du lease (75% et 90%) et au prêt PPP (juste valeur contre nominal).</p>
+  <p>Question ouverte : règle US, règle IFRS, conséquence. Question chiffrée : lease (un seul test à 75% ou 90% suffit), prêt à taux bonifié (juste valeur contre nominal), ou dépréciation (cash flows non actualisés côté US).</p>
 </div>
 
-<h2 id="who">Who writes the rules</h2>
-<div class="box key"><span class="tag">Must know</span>
+<h2 id="map">The differences that matter</h2>
+<div class="box key"><span class="tag">Must know · who writes US GAAP</span>
+  <p>The SEC has the legal power. The FASB writes the standards. Citation: <span class="mono">ASC Topic–Subtopic–Section–Paragraph</span>. Example: ASC 210-20-60-5. The GASB is the public sector. Do not mix it with the FASB.</p>
+</div>
+<div class="tbl-wrap"><table>
+  <tr><th>Topic</th><th>The split</th></tr>
+  <tr><td>Consolidation</td><td>US: VIE first, then voting rights. IFRS: power + variable returns + ability to affect them. Potential voting rights count under IFRS, generally not under US GAAP.</td></tr>
+  <tr><td>NCI</td><td>US: fair value only. IFRS: choice, deal by deal, fair value or share of net assets.</td></tr>
+  <tr><td>Contingencies in a deal</td><td>US: contingent assets and liabilities at FV if measurable. IFRS: contingent liabilities if reliable. <strong>Contingent assets: no.</strong></td></tr>
+  <tr><td>Pushdown</td><td>US: the acquired company may push the new fair values into its own accounts. IFRS: not provided.</td></tr>
+  <tr><td>Pensions</td><td>US: actuarial gains in profit now, <strong>or</strong> OCI then amortise (corridor). Past service: OCI, then amortise. IFRS: actuarial gains in OCI only. Past service: all in profit now.</td></tr>
+  <tr><td>Revenue "probable"</td><td>Same 5 steps. US ≈ <strong>75–80%</strong>. IFRS <strong>&gt; 50%</strong>. A contract can pass IFRS and fail US GAAP.</td></tr>
+  <tr><td>R&amp;D</td><td>US expenses both. IFRS expenses research and capitalises development only if all six tests are met.</td></tr>
+  <tr><td>Leases</td><td>ASC 842 still splits finance and operating. IFRS 16: one model for the lessee.</td></tr>
+  <tr><td>Cheap government loan</td><td>IFRS: the gap versus a market rate is a grant. US: no imputed interest on a government-set rate.</td></tr>
+  <tr><td>PPE</td><td>IFRS may revalue. US: historical cost only. US impairment is not reversed. US step 1 uses <strong>undiscounted</strong> cash flows.</td></tr>
+</table></div>
+<div class="box fr"><span class="tag">Full goodwill / partial</span>
+  <p>Full = tu valorises aussi la part des minoritaires, donc le goodwill inclut leur part. Partial = goodwill de l'acheteur seulement. Les US n'ont pas le choix.</p>
+</div>
+
+<h2 id="revenue">Revenue, the extra splits</h2>
+<div class="box key"><span class="tag">Five steps, then three traps</span>
+  <p>Contract (collection probable) → distinct obligations → price → allocate on standalone prices → recognise when each obligation is satisfied.</p>
   <ul>
-    <li>The <strong>SEC</strong> has the legal power, under the 1934 Act, to set reporting rules for public companies. It looks to the <strong>FASB</strong>.</li>
-    <li>The FASB writes US GAAP. Its parent, the Financial Accounting Foundation, appoints the board and protects its independence.</li>
-    <li>US GAAP is organised in the <strong>Accounting Standards Codification</strong>. Citation: <span class="mono">ASC Topic–Subtopic–Section–Paragraph</span>. Example: ASC 210-20-60-5 is Topic 210 (balance sheet), subtopic 20 (offsetting), section 60, paragraph 5.</li>
-    <li>The GASB is the public-sector board. Do not mix it with the FASB.</li>
+    <li><strong>Licence renewal.</strong> US: no revenue until the renewal period starts. IFRS: that delay is not required.</li>
+    <li><strong>Contract-cost impairment.</strong> US: no reversal. IFRS: reversal allowed.</li>
+    <li><strong>Shipping after control has passed.</strong> US: election to treat it as a fulfilment cost. IFRS: no election.</li>
   </ul>
-</div>
-<div class="box mi"><span class="tag">Converged, but not identical</span>
-  <p>Joint projects aligned revenue, business combinations, non-controlling interests, fair value, borrowing costs, segments, share-based pay and non-monetary exchanges. The exam is about the differences that remained.</p>
-</div>
-
-<h2 id="map">The map, one screen</h2>
-<div class="tbl-wrap"><table>
-  <tr><th>Topic</th><th>The split to remember</th></tr>
-  <tr><td>Comparatives</td><td>US GAAP itself does not require them. SEC does: two years, except the balance sheet needs only one comparative year.</td></tr>
-  <tr><td>Consolidation</td><td>US: test VIE first, then voting rights. IFRS: power + variable returns + ability to affect them.</td></tr>
-  <tr><td>Business combination</td><td>NCI, contingencies, pushdown. Subsequent impairment and deferred tax still differ.</td></tr>
-  <tr><td>Pensions</td><td>US may use the corridor. IFRS takes actuarial gains to OCI and past service cost straight to profit.</td></tr>
-  <tr><td>Revenue</td><td>Same 5 steps. "Probable" is ~75–80% in US GAAP and &gt;50% in IFRS.</td></tr>
-  <tr><td>R&amp;D</td><td>US expenses research and development. IFRS capitalises development if six tests are met.</td></tr>
-  <tr><td>Leases</td><td>IFRS 16: almost every lease on the balance sheet, one model. ASC 842: still finance vs operating.</td></tr>
-  <tr><td>Grants</td><td>IAS 20 has a model. US GAAP has no equivalent for companies, and does not impute interest on a government rate.</td></tr>
-  <tr><td>PPE</td><td>IFRS allows revaluation. US GAAP is historical cost only. US impairment is not reversed.</td></tr>
-  <tr><td>Share-based pay</td><td>Same entries. Classification, the grant date and the employee definition differ.</td></tr>
-</table></div>
-
-<h2 id="presentation">Presentation</h2>
-<div class="tbl-wrap"><table>
-  <tr><th></th><th>US GAAP</th><th>IFRS</th></tr>
-  <tr><td>Capital management</td><td>No specific disclosure</td><td>Required</td></tr>
-  <tr><td>Critical judgements and estimates</td><td>Less prominent</td><td>More prominent</td></tr>
-  <tr><td>Commitments to related parties</td><td>No specific requirement</td><td>Disclosed</td></tr>
-  <tr><td>Comparatives</td><td>Not required by GAAP. SEC: two years of statements, balance sheet only one comparative year</td><td>One comparative year</td></tr>
-</table></div>
-
-<h2 id="consolidation">Consolidation</h2>
-<div class="box key"><span class="tag">Must know</span>
-  <p><strong>IFRS control</strong> = power over the investee + exposure to variable returns + the ability to use that power to affect those returns.</p>
-  <p><strong>US GAAP is two models, in this order.</strong> First ask if the entity is a VIE. A VIE is consolidated by the party that has both: power over the activities that matter most, and the obligation to absorb losses or the right to receive benefits that could be significant. If it is not a VIE, use the voting-interest model.</p>
-  <p><strong>Potential voting rights</strong> (options, convertibles) are considered for significant influence under IFRS. Under US GAAP they generally are not.</p>
-</div>
-
-<h2 id="bcom">Business combinations</h2>
-<div class="box key"><span class="tag">Must know · three real differences</span>
-  <div class="tbl-wrap"><table>
-    <tr><th></th><th>US GAAP</th><th>IFRS</th></tr>
-    <tr><td>Contingencies</td><td>Contingent assets and liabilities recognised at fair value if that fair value can be determined in the measurement period</td><td>Contingent <strong>liabilities</strong> if fair value is reliable. Contingent <strong>assets are not recognised</strong></td></tr>
-    <tr><td>Pushdown</td><td>The acquired company <em>may</em> push the deal's fair values into its own separate accounts after a change in control</td><td>Not provided for</td></tr>
-    <tr><td>Non-controlling interest</td><td>Fair value only (full goodwill)</td><td>Choice, deal by deal: fair value, or the share of identifiable net assets (partial goodwill)</td></tr>
-  </table></div>
-  <p>The definitions of control also differ (see above). After the deal, impairment testing and deferred tax (a valuation allowance under US GAAP) still diverge.</p>
-</div>
-<div class="box fr"><span class="tag">En français</span>
-  <p>Full goodwill = tu valorises aussi la part des minoritaires à la juste valeur, donc le goodwill inclut leur part. Partial goodwill = le goodwill n'est que celui de l'acheteur. Les US n'ont pas le choix. IFRS oui.</p>
-</div>
-
-<h2 id="pensions">Pensions</h2>
-<div class="box mi"><span class="tag">The two plans, in one line</span>
-  <p><strong>Defined benefit:</strong> the pension is promised (a formula of salary and years). The company carries the risk. <strong>Defined contribution:</strong> the contribution is promised, the account belongs to the employee, the outcome depends on the investments.</p>
-</div>
-<div class="tbl-wrap"><table>
-  <tr><th></th><th>US GAAP</th><th>IAS 19</th></tr>
-  <tr><td>Actuarial gains and losses</td><td>Choice: in profit immediately, <strong>or</strong> in OCI and amortised at least as fast as the corridor</td><td>In OCI. <strong>No option</strong> to put them in profit. No corridor.</td></tr>
-  <tr><td>Past service cost</td><td>To OCI when the plan is amended, then amortised</td><td>All in profit immediately when the plan is amended. No spreading.</td></tr>
-  <tr><td>Where the cost sits</td><td>Service cost with other compensation (operating). Net interest <strong>outside</strong> operating, usually in finance</td><td>No required split. Usually one line.</td></tr>
-  <tr><td>What a DC plan is</td><td>Individual account, contributions plus investment result</td><td>The employer's obligation is limited to what it pays into a fund. No requirement for individual accounts.</td></tr>
-</table></div>
-<div class="box trap"><span class="tag">The polling question has no single tick</span>
-  <p>"Under US GAAP, actuarial gains are recognised in OCI / in P&amp;L / in OCI and amortised into P&amp;L." The guidance allows <strong>either</strong> immediate P&amp;L <strong>or</strong> OCI plus amortisation (corridor or faster). IFRS allows neither of those P&amp;L routes. If the question forces one US habit, the corridor (OCI, then amortise) is the one that differs from IFRS.</p>
-</div>
-
-<h2 id="revenue">Revenue · ASC 606 and IFRS 15</h2>
-<div class="box key"><span class="tag">Must know · same five steps</span>
-  <div class="flow">
-    <div class="step"><b>Contract</b>Exists, and collection is probable.</div>
-    <div class="step"><b>Obligations</b>Distinct promises.</div>
-    <div class="step"><b>Price</b>Including variable consideration.</div>
-    <div class="step"><b>Allocate</b>On relative standalone prices.</div>
-    <div class="step"><b>Recognise</b>When or as each obligation is satisfied.</div>
-  </div>
-  <p>"Probable" is the trap inside step 1. US GAAP: likely, in practice about <strong>75–80%</strong>. IFRS: more likely than not, so <strong>above 50%</strong>. A contract can pass IFRS and fail US GAAP. Few cases, but it is the definition they want.</p>
-</div>
-<div class="tbl-wrap"><table>
-  <tr><th></th><th>ASC 606</th><th>IFRS 15</th></tr>
-  <tr><td>Licence: point in time or over time</td><td>Depends on the IP: functional (right to use, point in time) vs symbolic (right to access, over time)</td><td>Depends on whether the seller's activities significantly change the IP</td></tr>
-  <tr><td>Renewal of a licence</td><td>No revenue until the renewal period begins</td><td>That delay is not required, so revenue can be earlier</td></tr>
-  <tr><td>Contract-cost impairment</td><td>No reversal</td><td>Reversal allowed if the conditions improve</td></tr>
-  <tr><td>Shipping after control has passed</td><td>Election to treat it as a fulfilment cost, not a separate obligation</td><td>No election. You must check if it is a separate obligation</td></tr>
-  <tr><td>Sales taxes</td><td>Election to present them all net</td><td>No election. Tax by tax, is it collected for a third party?</td></tr>
-  <tr><td>Non-cash consideration</td><td>Measure at contract inception. Variability from the form of the asset is not "variable consideration"</td><td>Silent on the date and the method</td></tr>
-</table></div>
-
-<h2 id="instruments">Financial assets, lightly</h2>
-<div class="box key"><span class="tag">Must know · IFRS drives the measurement</span>
-  <p>Under IFRS the category decides everything, and initial measurement is always fair value, plus or minus transaction costs.</p>
-  <div class="tbl-wrap"><table>
-    <tr><th>IFRS bucket</th><th>Afterwards</th><th>Gains</th><th>US name you will see</th></tr>
-    <tr><td>Amortised cost</td><td>Amortised cost</td><td>In profit</td><td>Held to maturity / held for investment, receivables</td></tr>
-    <tr><td>FVTPL</td><td>Fair value</td><td>All in profit</td><td>Trading</td></tr>
-    <tr><td>FVTOCI</td><td>Fair value</td><td>Fair value in OCI. Interest and dividends in profit</td><td>Available for sale / held for sale</td></tr>
-  </table></div>
 </div>
 
 <h2 id="rd">Research and development</h2>
-<div class="box key"><span class="tag">Must know · the six IFRS tests</span>
-  <p><strong>US GAAP (ASC 730):</strong> research and development are expensed as incurred. Two software exceptions, with their own tests: software to be sold (ASC 985-20) and internal-use software (ASC 350-40). In-process R&amp;D is capitalised <strong>only when bought in a business combination</strong>.</p>
-  <p><strong>IFRS (IAS 38):</strong> research is always expensed. Development is capitalised only if <strong>all six</strong> are true:</p>
-  <ol>
-    <li>Technical feasibility of completing the asset.</li>
-    <li>Intention to complete it.</li>
-    <li>Ability to use or sell it.</li>
-    <li>How it will generate probable future benefits.</li>
-    <li>Resources available to finish and to use or sell it.</li>
-    <li>Expenditure can be measured reliably.</li>
-  </ol>
-  <p>IFRS also allows capitalisation of in-process R&amp;D bought in an <strong>asset deal</strong>, not only in a business combination.</p>
+<div class="box key"><span class="tag">Must know · six tests, all of them</span>
+  <p>US GAAP (ASC 730): expense research and development. Software to be sold (ASC 985-20) and internal-use software (ASC 350-40) have their own tests. In-process R&amp;D is capitalised <strong>only in a business combination</strong>.</p>
+  <p>IFRS: research is always an expense. Development is capitalised only if all six are true: technically feasible, intended, usable or saleable, probable benefits, resources available, expenditure measurable. IFRS can also capitalise IPR&amp;D bought in an asset deal.</p>
 </div>
-<div class="box fr"><span class="tag">Mémo des 6</span>
+<div class="box fr"><span class="tag">Mémo</span>
   <p>Faisable, voulu, vendable ou utilisable, rentable, finançable, mesurable. Il en manque un → charge.</p>
 </div>
 
-<h2 id="lease">Leases · the numerical</h2>
-<div class="box key"><span class="tag">Must know · US finance lease if any one test is met</span>
+<h2 id="lease">Leases</h2>
+<div class="box key"><span class="tag">Must know · one yes is enough, US finance lease</span>
   <ol>
     <li>Ownership transfers by the end.</li>
     <li>A purchase option the lessee is reasonably certain to exercise.</li>
-    <li>The term is a <strong>major part</strong> of the economic life. Bright line: <strong>75%</strong>.</li>
-    <li>The present value of payments is <strong>substantially all</strong> of fair value. Bright line: <strong>90%</strong>.</li>
-    <li>The asset is so specialised that it has no alternative use. (Checked in the class example.)</li>
+    <li>Term is a major part of economic life. Bright line: <strong>75%</strong>.</li>
+    <li>Present value of payments is substantially all of fair value. Bright line: <strong>90%</strong>.</li>
+    <li>The asset is so specialised it has no alternative use.</li>
   </ol>
-  <p>Payments in advance (annuity due):</p>
-  <p class="formula">PV = payment × (1 + r) × [1 − (1 + r)<sup>−n</sup>] / r</p>
+  <p class="formula">Payments in advance: PV = payment × (1 + r) × [1 − (1 + r)<sup>−n</sup>] / r</p>
 </div>
-<div class="box ex"><span class="tag">Example · Lessee Corp, classify it</span>
-  <p>5-year lease, economic life 6 years, no renewal, no purchase option, title stays with the lessor. Payment <strong>$1,100 at the start of each year</strong>. Incremental borrowing rate <strong>7%</strong> (the rate in the lease is not known). Fair value <strong>$5,000</strong>. No residual guarantee. Equipment is not specialised. Hint in the slide: PV = <strong>$4,825</strong>.</p>
-  <div class="tbl-wrap"><table>
-    <tr><th>Test</th><th>Number</th><th>Met?</th></tr>
-    <tr><td>Ownership transfers</td><td>No</td><td>No</td></tr>
-    <tr><td>Purchase option</td><td>None</td><td>No</td></tr>
-    <tr><td>Term / life</td><td>5 / 6 = <strong>83%</strong> ≥ 75%</td><td class="plus">Yes</td></tr>
-    <tr><td>PV / fair value</td><td>4,825 / 5,000 = <strong>96.5%</strong> ≥ 90%</td><td class="plus">Yes</td></tr>
-    <tr><td>Specialised</td><td>No</td><td>No</td></tr>
-  </table></div>
-  <p><strong>Finance lease.</strong> One yes is enough. Here two are yes. Check of the hint: 1,100 × 1.07 × [1 − 1.07<sup>−5</sup>] / 0.07 = 4,826.</p>
+<div class="box ex"><span class="tag">Class example · Lessee Corp → finance</span>
+  <p>5 years, life 6, no transfer, no option, not specialised. Payment <strong>$1,100 at the start of each year</strong>. Rate <strong>7%</strong>. Fair value <strong>$5,000</strong>. PV given = <strong>$4,825</strong> (check: 1,100 × 1.07 × [1 − 1.07<sup>−5</sup>] / 0.07 ≈ 4,826).</p>
+  <p>Term 5/6 = <strong>83% ≥ 75%</strong>. PV 4,825/5,000 = <strong>96.5% ≥ 90%</strong>. <strong>Finance lease.</strong></p>
 </div>
 <div class="tbl-wrap"><table>
-  <tr><th></th><th>ASC 842</th><th>IFRS 16</th></tr>
-  <tr><td>Intangible assets</td><td>Out of scope</td><td>Can be in scope</td></tr>
-  <tr><td>Lessee model</td><td>Still classify <strong>finance or operating</strong>. Both put an asset and a liability on the balance sheet</td><td><strong>No classification.</strong> Almost every lease is accounted for like a finance lease</td></tr>
-  <tr><td>Low-value assets</td><td>No exemption</td><td>Exemption, about <strong>$5,000</strong></td></tr>
-  <tr><td>Payments linked to an index or a rate</td><td>No remeasurement of the liability</td><td>Remeasure when the cash flows change</td></tr>
+  <tr><th></th><th>US finance, and every IFRS 16 lease</th><th>US operating</th></tr>
+  <tr><td>Balance sheet</td><td>Right-of-use asset and liability</td><td>Right-of-use asset and liability too</td></tr>
+  <tr><td>Profit</td><td>Front-loaded interest + straight-line amortisation</td><td>One straight-line expense</td></tr>
+  <tr><td>Cash flow</td><td>Principal in financing</td><td>The whole payment in operating</td></tr>
 </table></div>
-<div class="tbl-wrap"><table>
-  <tr><th>Lessee, what you see</th><th>Finance (and all IFRS 16 leases)</th><th>Operating, US only</th></tr>
-  <tr><td>Balance sheet</td><td>Right-of-use asset and liability</td><td>Right-of-use asset and liability</td></tr>
-  <tr><td>Profit</td><td>Interest, front-loaded, plus straight-line amortisation</td><td>One straight-line lease expense</td></tr>
-  <tr><td>Cash flow</td><td>Interest in operating, principal in financing</td><td>The whole payment in operating</td></tr>
-</table></div>
-<div class="box ex"><span class="tag">The two polling answers</span>
+<div class="box trap"><span class="tag">Two false sentences from the poll</span>
   <ul>
-    <li>"Under both standards the lessee no longer distinguishes finance and operating, because both are on the balance sheet." <strong>False.</strong> ASC 842 still classifies. Only the balance-sheet recognition became similar.</li>
-    <li>"An IFRS 16 company has a lower lease expense than an ASC 842 company." <strong>False.</strong> IFRS capitalises the lease. Profit then shows depreciation and interest, not a smaller "lease expense". Early years can even be heavier, because interest is front-loaded.</li>
+    <li>"Both standards no longer distinguish finance and operating." <strong>False.</strong> ASC 842 still classifies. Only the balance sheet became similar.</li>
+    <li>"IFRS 16 shows a lower lease expense." <strong>False.</strong> The rent is capitalised. Profit shows depreciation and interest, heavier in the early years.</li>
   </ul>
+  <p>Also: intangibles are out of ASC 842 and can be in IFRS 16. Low-value exemption about <strong>$5,000</strong> is IFRS only. IFRS remeasures when an index changes the cash flows. US does not.</p>
 </div>
 
-<h2 id="grant">Government grants · the PPP loan</h2>
-<div class="box key"><span class="tag">Must know · IAS 20 vs a hole in US GAAP</span>
-  <p>IFRS recognises a grant when there is reasonable assurance of both: the conditions will be met, and the grant will be received. A grant linked to income is deferred and released as the expense happens. A grant linked to an asset is deferred and released along with depreciation.</p>
-  <p>A government loan at a below-market rate: the cash minus the present value at a <strong>market</strong> rate is a grant (IAS 20). US GAAP does <strong>not</strong> impute that interest. Rates set by a government agency are outside ASC 835-30. There is also no general US model for grants to companies.</p>
-</div>
-<div class="box ex"><span class="tag">Example · $100,000 PPP loan at 1%, market rate 5%</span>
-  <p>Cash flows in the slide: 1,000 at the end of year 1 (the interest) and 101,000 at the end of year 2 (repayment plus interest). Discounted at 5%:</p>
+<h2 id="grant">The PPP loan</h2>
+<div class="box ex"><span class="tag">Class example · $100,000 at 1%, market rate 5%</span>
+  <p>Cash flows: 1,000 at the end of year 1, and 101,000 at the end of year 2.</p>
   <p class="formula">1,000 / 1.05 + 101,000 / 1.05² = 952 + 91,610 = <span class="hl">92,562</span><br>Grant = 100,000 − 92,562 = <span class="hl">7,438</span></p>
   <div class="vs">
-    <div><h4>US GAAP</h4><p>Dr Cash 100,000<br>Cr Loan 100,000<br>No grant.</p></div>
-    <div><h4>IFRS</h4><p>Dr Cash 100,000<br>Cr Loan 92,562<br>Cr Grant 7,438</p></div>
+    <div><h4>US GAAP</h4><p>Dr Cash 100,000<br>Cr Loan 100,000<br>No grant. A government-set rate is outside ASC 835-30.</p></div>
+    <div><h4>IFRS · IAS 20</h4><p>Dr Cash 100,000<br>Cr Loan 92,562<br>Cr Grant 7,438</p></div>
   </div>
 </div>
 
-<h2 id="ppe">PPE and impairment</h2>
-<div class="tbl-wrap"><table>
-  <tr><th></th><th>IFRS</th><th>US GAAP</th></tr>
-  <tr><td>Measurement</td><td>Cost, or revaluation to fair value</td><td><strong>Historical cost only.</strong> No revaluation</td></tr>
-  <tr><td>Components</td><td>Significant parts depreciated separately</td><td>No equivalent requirement</td></tr>
-  <tr><td>Major overhaul</td><td>Capitalise if it meets the asset test. Derecognise what remains of the previous overhaul</td><td>Same idea, or an option to expense as incurred</td></tr>
-  <tr><td>Borrowing costs</td><td>Capitalise on a qualifying asset, <strong>including FX differences</strong> on the foreign borrowing</td><td>Capitalise the interest. <strong>Do not</strong> capitalise the FX difference</td></tr>
-  <tr><td>Impairment reversal</td><td>Allowed, except on goodwill</td><td><strong>Not allowed</strong></td></tr>
-</table></div>
-<div class="box key"><span class="tag">Must know · how the impairment test works</span>
-  <div class="tbl-wrap"><table>
-    <tr><th></th><th>US long-lived assets (ASC 360)</th><th>US indefinite intangibles (ASC 350)</th><th>IFRS (IAS 36)</th></tr>
-    <tr><td>When</td><td>Only if a trigger</td><td>Every year, and on a trigger</td><td>Every year for goodwill and indefinite lives, plus a trigger</td></tr>
-    <tr><td>Steps</td><td><strong>Two.</strong> (1) Undiscounted cash flows: is the carrying amount recoverable? (2) If not, loss = carrying amount − fair value</td><td>One step, to fair value</td><td>One step. Recoverable amount = the higher of value in use and fair value less costs of disposal</td></tr>
-    <tr><td>Level</td><td>Asset group</td><td>The asset, or a combined unit</td><td>The asset or the CGU</td></tr>
-  </table></div>
-</div>
-<div class="box ex"><span class="tag">The two true / false, both from the recap poll</span>
+<h2 id="ppe">Impairment and PPE</h2>
+<div class="box key"><span class="tag">Must know</span>
   <ul>
-    <li>"Reversal of impairment is not allowed under US GAAP." <strong>True.</strong></li>
-    <li>"Under US GAAP, PPE may be revalued to fair value if an active market exists." <strong>False.</strong> Revaluation is an IFRS option. US GAAP stays at historical cost even if a market price is easy to observe.</li>
+    <li>US long-lived assets, two steps. (1) Are <strong>undiscounted</strong> cash flows below the carrying amount? (2) If yes, loss = carrying amount − fair value. IFRS has one step: recoverable amount = the higher of value in use and fair value less costs of disposal. Value in use is discounted.</li>
+    <li>"US GAAP does not reverse an impairment." <strong>True.</strong> Except you do not reverse goodwill under IFRS either.</li>
+    <li>"US GAAP may revalue PPE if an active market exists." <strong>False.</strong></li>
   </ul>
 </div>
-<div class="box trap"><span class="tag">Trap · step 1 uses undiscounted cash flows</span>
-  <p>A US long-lived asset can survive step 1 (undiscounted cash covers the carrying amount) and still be worth less than its book value in present-value terms. IFRS would look at value in use, which is discounted, and might impair. Same asset, different loss.</p>
+<div class="box trap"><span class="tag">Trap</span>
+  <p>An asset can pass the US undiscounted test and still be impaired under IFRS, because IFRS discounts.</p>
 </div>
 
-<h2 id="sbc">Share-based payments</h2>
-<div class="box key"><span class="tag">Same entries, different borders</span>
-  <p>Both standards expense the service. Equity-settled: Dr Expense, Cr Equity. Cash-settled: Dr Expense, Cr Liability.</p>
-  <div class="tbl-wrap"><table>
-    <tr><th></th><th>US GAAP</th><th>IFRS 2</th></tr>
-    <tr><td>Equity or liability</td><td>Specific ASC 718 tests</td><td>Settled in shares → equity. Settled in cash → liability</td></tr>
-    <tr><td>Who is an employee</td><td>Narrow, legal / IRS definition. Non-employee awards measured at the more reliable of the goods received or the instruments issued</td><td>Broader. Employee-type services are treated like employees, even if the person is not a legal employee</td></tr>
-    <tr><td>Grant date</td><td>The person must already be affected by the risks and rewards of the shares</td><td>That condition is not required, so the cost can start earlier when the grant is delayed</td></tr>
-    <tr><td>Volatility and expected term</td><td>SAB Topic 14, including a simplified method for the expected term. Non-public entities have a practical expedient</td><td>No equivalent guidance</td></tr>
-  </table></div>
+<h2 id="sbc">Share-based payments, in four lines</h2>
+<div class="box key"><span class="tag">Same entry</span>
+  <p>Equity-settled: Dr Expense, Cr Equity. Cash-settled: Dr Expense, Cr Liability. US uses a narrow legal definition of an employee. IFRS is broader. The US grant date requires the person to already bear the risks of the shares, so the cost can start later than under IFRS.</p>
 </div>
 
 <h2 id="selftest">Self-test</h2>
 <div class="quiz">
-<details><summary>Decode ASC 210-20-60-5.</summary><div>Topic 210, subtopic 20, section 60, paragraph 5. Topics, then subtopics, then sections, then paragraphs.</div></details>
-<details><summary>NCI measurement: who has a choice?</summary><div>IFRS: fair value or proportionate share of net assets. US GAAP: fair value only.</div></details>
-<details><summary>Contingent asset acquired in a deal.</summary><div>US GAAP: recognise at fair value if it can be measured in the measurement period. IFRS: do not recognise a contingent asset.</div></details>
-<details><summary>Past service cost on a plan amendment.</summary><div>US: OCI, then amortise. IFRS: all in profit now.</div></details>
-<details><summary>"Probable" for revenue.</summary><div>US about 75–80% (likely). IFRS above 50% (more likely than not).</div></details>
-<details><summary>List the six development tests. What does US GAAP do instead?</summary><div>Feasible, intended, usable or saleable, probable benefits, resources, reliably measurable. US GAAP expenses R&amp;D, with software exceptions, and capitalises IPR&amp;D only in a business combination.</div></details>
-<details><summary>Lease: 5 years, life 6, PV 4,825, fair value 5,000, no transfer, no option. Classify.</summary><div>Finance. 83% ≥ 75% and 96.5% ≥ 90%. One test would have been enough.</div></details>
-<details><summary>Does IFRS 16 still have operating leases for lessees? Does ASC 842?</summary><div>IFRS 16: no (low-value and short-term are exemptions, not an operating model). ASC 842: yes. Both put the lease on the balance sheet. The profit pattern differs.</div></details>
-<details><summary>PPP loan of 100,000. PV at market 92,562. Write both entries.</summary><div>US: liability 100,000. IFRS: liability 92,562 and grant 7,438.</div></details>
-<details><summary>Two statements: "US GAAP never reverses an impairment." "US GAAP revalues PPE when a market exists."</summary><div>True. False.</div></details>
+<details><summary>NCI, contingent asset, past service cost.</summary><div>NCI: US fair value only, IFRS has the choice. Contingent asset: US yes if measurable, IFRS no. Past service: US OCI then amortise, IFRS all in profit now.</div></details>
+<details><summary>Lessee Corp: 5/6 and 4,825/5,000. Classify. Does IFRS 16 still have operating leases for lessees?</summary><div>Finance. 83% and 96.5%. One test was enough. IFRS 16: no operating model for the lessee. ASC 842: yes.</div></details>
+<details><summary>PPP. Write both entries.</summary><div>US: loan 100,000. IFRS: loan 92,562 and grant 7,438.</div></details>
 </div>
 
 <h2 id="exercises">Short numericals</h2>
+<p>New figures, same tests as the class. Practice, not a second slide.</p>
 
 <article class="exo">
-  <div class="exo-head"><span class="n">EX 1</span><h3>Classify the lease, then say what profit looks like</h3></div>
+  <div class="exo-head"><span class="n">EX 1</span><h3>Classify a lease, and say what profit looks like</h3></div>
   <div class="exo-body">
-    <p>Use the Lessee Corp facts. Then say, in one line each, the profit pattern under a US finance lease, a US operating lease, and IFRS 16.</p>
-    <details><summary>Correction</summary><div>
+    <p>4-year lease. Economic life 10 years. No transfer of ownership, no purchase option, asset not specialised. Payment <strong>€1,000 at the beginning of each year</strong>. Rate <strong>8%</strong>. Fair value <strong>€6,000</strong>.</p>
+    <ol>
+      <li>Present value of the payments.</li>
+      <li>US classification, with the two ratios.</li>
+      <li>What IFRS 16 does to the balance sheet and to profit. Is the low-value exemption available?</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
       <div class="box ex"><span class="tag">Answer</span>
-        <p>Finance lease under the US tests: term 83% of life, PV 96.5% of fair value. Ownership does not transfer and there is no option, but one failed test does not save it. US finance and IFRS 16: interest (front-loaded) plus straight-line amortisation, principal in financing cash flow. US operating: a single straight-line expense, all in operating cash flow, even though the asset and the liability are on the balance sheet.</p>
+        <p>PV <strong>3,577</strong>. Term <strong>40%</strong>, PV / fair value <strong>59.6%</strong>. US: <strong>operating</strong>. IFRS 16: asset and liability on the balance sheet, profit = depreciation + interest. The exemption does not apply: 6,000 is above the about-$5,000 low-value threshold.</p>
       </div>
       <div class="box fr"><span class="tag">Méthode</span>
-        <p>Tu calcules deux ratios avant de discuter. 5/6 et 4 825/5 000. Tu les compares à 75% et 90%. Tu conclus « finance » dès qu'un seul passe. Ensuite tu refuses la phrase « IFRS coûte moins cher » : le loyer est capitalisé, le résultat montre amortissement et intérêts.</p>
-      </div>
-    </div></details>
-  </div>
-</article>
-
-<article class="exo">
-  <div class="exo-head"><span class="n">EX 2</span><h3>The cheap government loan</h3></div>
-  <div class="exo-body">
-    <p>A company receives 100,000 at 1% when the market rate is 5%. The contractual cash flows, discounted at 5%, are worth 92,562. Write the day-1 entry under both frameworks and name the standard that creates the 7,438.</p>
-    <details><summary>Correction</summary><div>
-      <div class="box ex"><span class="tag">Answer</span>
-        <p>IFRS, IAS 20: Dr Cash 100,000; Cr Loan 92,562; Cr Government grant 7,438. The grant is then released against the related cost, or along with depreciation if it funds an asset. US GAAP: Dr Cash 100,000; Cr Loan 100,000. No imputed interest, because a rate set by a government agency is outside ASC 835-30.</p>
-      </div>
-    </div></details>
-  </div>
-</article>
-
-<article class="exo">
-  <div class="exo-head"><span class="n">EX 3</span><h3>Same facts, two frameworks</h3></div>
-  <div class="exo-body">
-    <p>For each item, give the US treatment and the IFRS treatment in under fifteen words.</p>
-    <ol>
-      <li>Development spend that meets all six tests.</li>
-      <li>Actuarial gain on a pension.</li>
-      <li>Non-controlling interest.</li>
-      <li>A brand the company still uses, carried at cost, and an active market exists.</li>
-      <li>Impairment of a factory that later recovers.</li>
-    </ol>
-    <details><summary>Correction</summary><div>
-      <div class="box ex"><span class="tag">Answer</span>
         <ol>
-          <li>US: expense (unless it is software meeting ASC 985 or 350-40). IFRS: capitalise.</li>
-          <li>US: profit now, or OCI and amortise. IFRS: OCI only, no recycling through that corridor.</li>
-          <li>US: fair value. IFRS: fair value or share of net assets.</li>
-          <li>US: stay at cost. IFRS: revaluation is allowed, not required.</li>
-          <li>US: the loss stays. IFRS: reverse it, except if it was goodwill.</li>
+          <li>Paiements d'avance : 1 000 × 1,08 × [1 − 1,08<sup>−4</sup>] / 0,08. 1,08⁴ ≈ 1,3605, donc 1,08<sup>−4</sup> ≈ 0,735. Il reste 0,265. Divisé par 0,08 ≈ 3,312. Fois 1,08 ≈ <strong>3 577</strong>.</li>
+          <li>Durée : 4 / 10 = 40%, sous 75%. Valeur : 3 577 / 6 000 = 59,6%, sous 90%. Aucun des cinq tests ne passe. Un seul aurait suffi pour dire « finance ». Ici, <strong>operating</strong> en US GAAP. Au bilan US il y a quand même un actif et une dette (ASC 842). Le résultat est un loyer linéaire.</li>
+          <li>IFRS 16 ne classe plus. Tu capitalises. Le résultat montre un amortissement et des intérêts, plus lourds au début. L'exemption low-value vise un actif d'environ 5 000 quand il est neuf. Ici la juste valeur est 6 000, donc tu capitalises.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 2</span><h3>A zero-interest government loan</h3></div>
+  <div class="exo-body">
+    <p>The company receives <strong>€50,000</strong> today and repays <strong>€50,000</strong> in exactly 2 years. No interest is charged. A market loan would cost <strong>5%</strong>. Write the day-1 entry under US GAAP and under IFRS.</p>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Present value <strong>45,351</strong>. Grant <strong>4,649</strong>. US: Dr Cash 50,000, Cr Loan 50,000. IFRS: Dr Cash 50,000, Cr Loan 45,351, Cr Grant 4,649.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <p>Tu actualises au taux de marché, pas au taux du contrat. 50 000 / 1,05² = 50 000 / 1,1025 = <strong>45 351</strong>. La subvention est l'écart : 50 000 − 45 351 = <strong>4 649</strong>. Côté US, un taux fixé par l'État ne s'impute pas (ASC 835-30). La dette reste au nominal. Même geste que le PPP du cours, sans les intérêts de 1%.</p>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 3</span><h3>Same factory, two impairment tests</h3></div>
+  <div class="exo-body">
+    <p>A factory is carried at <strong>100</strong>. Undiscounted future cash flows: <strong>130</strong>. Value in use (discounted): <strong>75</strong>. Fair value less costs of disposal: <strong>70</strong>. Next year the recoverable amount is back to 100.</p>
+    <ol>
+      <li>US loss this year, and why.</li>
+      <li>IFRS loss this year.</li>
+      <li>Can each framework reverse the loss next year?</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>US loss: <strong>0</strong>. IFRS loss: <strong>25</strong>. Next year: US cannot reverse. IFRS can, because this is not goodwill.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Étape 1 US : les cash flows <em>non actualisés</em> (130) couvrent la valeur comptable (100). Tu t'arrêtes. Tu ne regardes pas la juste valeur de 70. Perte = 0.</li>
+          <li>IFRS, une seule étape. Montant recouvrable = le plus haut entre la valeur d'utilité (75) et la juste valeur nette des frais de sortie (70), donc <strong>75</strong>. Perte = 100 − 75 = <strong>25</strong>.</li>
+          <li>Le test US non actualisé laisse passer un actif qu'IFRS déprécie. L'année d'après, US GAAP n'autorise pas la reprise. IFRS oui, sauf si la perte était du goodwill.</li>
         </ol>
       </div>
     </div></details>

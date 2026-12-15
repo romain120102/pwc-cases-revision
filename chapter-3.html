@@ -14,214 +14,142 @@
 <header class="chap-head">
   <div class="eyebrow">Session 3 · Deals data analytics</div>
   <h1>Data analytics</h1>
-  <p class="lede">This session is not a coding course. It is how a deals team turns messy operational data into the bridges a buyer will pay for: who the customers are, whether growth is price or volume, and whether a new site has reached its normal level.</p>
-  <div class="legend"><span class="chip key">Must know</span><span class="chip ex">Example</span><span class="chip fr">Français</span><span class="chip trap">Trap</span><span class="chip mi">Good to know</span></div>
+  <p class="lede">Not a coding course. The statements say how much. The data says why. You need the pipeline, the right analysis, and four small calculations. There is no corrected case in this session. The exercises are the practice.</p>
+  <div class="legend"><span class="chip key">Must know</span><span class="chip ex">Example</span><span class="chip fr">Français</span><span class="chip trap">Trap</span></div>
 </header>
 
 <div class="box fr"><span class="tag">Ce que tu dois savoir faire</span>
-  <p>Expliquer le chemin des données (extraire, nettoyer, modéliser, réconcilier, raconter). Poser la bonne analyse sur le bon sujet. Calculer un petit pont : prix / volume / mix, un ARR, un churn, un run-rate. Dire à quel ajustement d'EBITDA ça sert dans la due diligence.</p>
+  <p>Dire l'ordre du travail (extraire, nettoyer, réconcilier, puis seulement le graphique). Calculer un churn, un ARR, un NRR, un pont prix / volume, un run-rate. Relier le résultat à un ajustement d'EBITDA.</p>
 </div>
 
-<h2 id="why">Why the team exists</h2>
-<div class="box key"><span class="tag">Must know</span>
-  <p>The financial statements say <em>how much</em>. The operational data says <em>why</em>. A buyer prices a maintainable EBITDA. Data analytics decomposes the drivers: customers, products, channels, sites.</p>
-  <p>Inside PwC Deals, a small specialist team (the slides say about a dozen) works next to the financial due diligence team. Profiles mix business and data. Tools named in class:</p>
+<h2 id="pipeline">The pipeline</h2>
+<div class="box key"><span class="tag">Must know · in this order</span>
+  <div class="flow">
+    <div class="step"><b>Extract</b>ERP, CRM, ledger, sales.</div>
+    <div class="step"><b>Transform</b>One definition of customer and of month. Keep the trail.</div>
+    <div class="step"><b>Load</b>One flat file, dimensions around it.</div>
+    <div class="step"><b>Reconcile</b>Tie it to the accounts. Then analyse.</div>
+  </div>
   <ul>
-    <li><strong>Prepare:</strong> Alteryx, Power Query.</li>
-    <li><strong>Model:</strong> Power Pivot, and PwC's own model.</li>
-    <li><strong>Show:</strong> Excel and Power BI. Python is also used.</li>
+    <li><strong>ETL</strong> = extract, transform, load. No audit trail, no number in the report. That includes a column rewritten by an AI.</li>
+    <li><strong>Flat file</strong> = one row, one fact. A <strong>dimension</strong> (customer, product, month) links by a key. <strong>Star</strong> = facts in the middle. Grain from the slides: product × customer × entity × period.</li>
+    <li>Prepare: Alteryx or Power Query. Model: Power Pivot. Show: Excel or Power BI.</li>
   </ul>
-</div>
-
-<h2 id="questions">Which analysis, for which question</h2>
-<div class="tbl-wrap"><table>
-  <tr><th>You have</th><th>You ask</th><th>You produce</th></tr>
-  <tr><td>Customers</td><td>Who is new, who left, who stays, what a customer is worth</td><td>New vs churn, vintage / cohort, retention, LTV</td></tr>
-  <tr><td>Products</td><td>Is growth price, volume or mix? Is the margin moving? Is the range ageing?</td><td>PVM, margin bridge, innovation and life cycle</td></tr>
-  <tr><td>Channels and sites</td><td>Where does it sell, at what margin, how full is the network</td><td>Penetration, geography, store KPIs, like-for-like</td></tr>
-  <tr><td>A subscription book</td><td>Is the recurring base growing without the one-offs</td><td>ARR and net revenue retention</td></tr>
-  <tr><td>A recent opening</td><td>What will it earn once it is mature</td><td>Run-rate, used as a quality-of-earnings adjustment</td></tr>
-</table></div>
-<div class="box mi"><span class="tag">Good to know · other jobs named in the slides</span>
-  <p>Portfolio analysis, geospatial (catchment areas, where to open), pricing, loan-book recovery, carve-out of a business unit, cohort performance, whitespace. Same machine: a clean table, then a question.</p>
-</div>
-
-<h2 id="pipeline">The pipeline, in the order the work happens</h2>
-<div class="flow">
-  <div class="step"><b>Extract</b>ERP, CRM, accounting, Excel. FEC, general ledger, sales, invoices, purchases.</div>
-  <div class="step"><b>Transform</b>Clean, map, one definition of "customer" and of "month".</div>
-  <div class="step"><b>Load</b>One flat file, plus dimension tables. This is the single source.</div>
-  <div class="step"><b>Reconcile</b>Tie the file to the audited accounts or to management's figures. Then analyse.</div>
-  <div class="step"><b>Tell it</b>One chart, one sentence, checked with management.</div>
-</div>
-<div class="box key"><span class="tag">Must know · words they can define</span>
-  <ul>
-    <li><strong>ETL</strong> = extract, transform, load. The point of the transform step is an <strong>audit trail</strong>: every change can be replayed. If a tool (including an AI) rewrites a column, you keep the trail. No trail, no number in the report.</li>
-    <li><strong>Flat file</strong> = one table. One row is one fact. One column is one attribute.</li>
-    <li><strong>Dimension</strong> = the descriptive table (customer, product, month, entity). It links to the flat file by a key, so you do not copy the customer's name onto every invoice line.</li>
-    <li><strong>Star model</strong> = the fact table in the middle, dimensions around it. Grain example from the slides: one line = the value of one product, for one customer, in one entity, in one period.</li>
-    <li><strong>Reconciliation</strong> happens before the clever chart. Against the source, and against the financial reporting. A model that does not tie to the P&amp;L is not a finding.</li>
-  </ul>
-</div>
-<div class="box fr"><span class="tag">Qui fait quoi, si on te le demande</span>
-  <p>Préparer le fichier et le modèle en étoile : analyste à senior. Réconcilier avec les comptes, puis faire les analyses : analyste à manager. Mettre l'histoire dans le rapport, après un échange avec le management : senior jusqu'au partner. L'ordre réel est : données → réconciliation → analyse → récit. Jamais l'inverse.</p>
-</div>
-
-<h2 id="when">Where it sits in the deal</h2>
-<div class="cols">
-  <div class="card accent"><h4>Before</h4><p>Is the data usable? Build the datacube. First analyses. Vendor due diligence charts on the top line.</p></div>
-  <div class="card accent"><h4>During</h4><p>Top line and gross margin for the financial DD. Drivers behind the business plan. The same cube goes to the bank and to commercial DD, so everyone argues from one file.</p></div>
-  <div class="card accent"><h4>After</h4><p>The KPIs the buyer will watch. A static report or a file they can filter.</p></div>
-</div>
-<div class="box key"><span class="tag">What lands in the report</span>
-  <p>Sections you should be able to name: top line, portfolio, cost structure, basis of preparation, and the <strong>inputs to quality-of-earnings adjustments</strong> (run-rate, pro forma). Around the report: a datapack (the detailed schedules) and a datacube (a clean base at the right grain, so a bidder can ask their own question).</p>
-</div>
-
-<h2 id="charts">Which picture</h2>
-<div class="tbl-wrap"><table>
-  <tr><th>You want</th><th>You use</th></tr>
-  <tr><td>The precise numbers</td><td>A table</td></tr>
-  <tr><td>A trend, or a distribution</td><td>A line or a histogram</td></tr>
-  <tr><td>What built the change from A to B</td><td>A bridge</td></tr>
-  <tr><td>The share of a total</td><td>A stacked bar or a doughnut</td></tr>
-  <tr><td>Two dimensions at once, and the odd point</td><td>Bubbles</td></tr>
-  <tr><td>Categories whose size and whose mix both matter</td><td>A Marimekko</td></tr>
-</table></div>
-<p>Five habits from the slides: start from the question, drop what does not answer it, pick the chart that matches, highlight the one number, write the sentence. A chart without a sentence is not an analysis.</p>
-
-<h2 id="customers">Customers · churn, retention, LTV</h2>
-<div class="box key"><span class="tag">Must know · say which definition you use</span>
-  <p class="formula">Churn (customers) = customers lost in the period / customers at the opening<br>Churn (revenue) = revenue lost from those customers / opening revenue<br>Retention = 1 − churn<br>LTV ≈ margin per customer per year / annual churn<br><span class="hl">or</span> LTV ≈ margin per year × average number of years</p>
-  <p>A <strong>cohort (vintage)</strong> is the group of customers acquired in the same period. You follow that group, instead of mixing new logos with old ones. Concentration is the share of sales in the top customers: a due diligence red flag when a few names are the EBITDA.</p>
-</div>
-<div class="box ex"><span class="tag">Example you can recompute</span>
-  <p>Opening book: 200 customers. 30 leave. 25 arrive. Average gross margin of a stayer: €400 a year. Customer churn = 30/200 = <strong>15%</strong>. Retention = 85%. A crude LTV = 400 / 0.15 ≈ <strong>€2,700</strong>. Closing customers = 200 − 30 + 25 = 195. The headcount fell even though 25 logos were signed: that is the point of separating new and churn.</p>
 </div>
 <div class="box trap"><span class="tag">Trap</span>
-  <p>Do not divide lost customers by the closing number, and do not mix a customer-count churn with a revenue churn in the same sentence. A lost whale and a lost small account are not the same economic fact.</p>
+  <p>A chart that does not tie to the P&amp;L is not a finding. Reconcile before you conclude.</p>
 </div>
 
-<h2 id="arr">ARR and net retention</h2>
+<h2 id="which">Which analysis</h2>
+<div class="tbl-wrap"><table>
+  <tr><th>Question</th><th>You compute</th><th>Chart</th></tr>
+  <tr><td>Who left, who is worth keeping</td><td>Churn, retention, cohort, LTV</td><td>A bridge or a cohort line</td></tr>
+  <tr><td>Is growth price or volume</td><td>PVM</td><td>A bridge</td></tr>
+  <tr><td>Is the recurring base healthy</td><td>ARR and NRR</td><td>A snowball bridge</td></tr>
+  <tr><td>What a new site will earn once mature</td><td>Run-rate</td><td>One bar in the EBITDA bridge</td></tr>
+  <tr><td>The share of a total</td><td>—</td><td>Stacked bar or doughnut</td></tr>
+</table></div>
+<p>Run-rate, PVM and cohorts are inputs to <strong>adjusted EBITDA</strong> (session 4). Like-for-like is growth of what was already open. It is not an annualisation.</p>
+
+<h2 id="formulas">The four formulas</h2>
 <div class="box key"><span class="tag">Must know</span>
-  <p><strong>ARR</strong> is the annualised recurring revenue of the customers active at a date. It is not the revenue of the year, and it excludes one-off setup fees.</p>
-  <p class="formula">Closing ARR = opening ARR + new + expansion − contraction − churn<br>NRR = (opening + expansion − contraction − churn) / opening</p>
-  <p>NRR ignores new logos. It answers: did the customers we already had spend more, or less? Above 100%, the existing base grows by itself. The slide shows this as a snowball bridge.</p>
+  <p class="formula">Churn = lost during the period / opening balance<br>Retention = 1 − churn<br>LTV ≈ annual margin per customer / annual churn</p>
+  <p class="formula">Closing ARR = opening + new + expansion − contraction − churn<br>NRR = (opening + expansion − contraction − churn) / opening</p>
+  <p class="formula">Volume = (Q1 − Q0) × P0<br>Price = (P1 − P0) × Q0<br>Cross = (P1 − P0) × (Q1 − Q0)</p>
+  <p class="formula">Run-rate adjustment = mature margin − margin actually booked</p>
 </div>
-<div class="box ex"><span class="tag">Example</span>
-  <p>Opening ARR 100. New logos 18. Upsell 12. Downgrades 5. Lost customers 9.</p>
-  <p>Closing ARR = 100 + 18 + 12 − 5 − 9 = <strong>116</strong>. NRR = (100 + 12 − 5 − 9) / 100 = <strong>98%</strong>. The book grew, but the existing customers shrank. A buyer who pays a multiple of "growth" needs to see that split.</p>
-</div>
-
-<h2 id="pvm">Price, volume, mix</h2>
-<div class="box key"><span class="tag">Must know · one product, then several</span>
-  <p>For one product the change in revenue splits in two, plus a cross term if you want it:</p>
-  <p class="formula">Volume = (Q1 − Q0) × P0<br>Price = (P1 − P0) × Q0<br>Cross = (P1 − P0) × (Q1 − Q0)<br>Volume + price + cross = Q1×P1 − Q0×P0</p>
-  <p>With several products, <strong>mix</strong> is the shift toward more expensive (or cheaper) products, at constant prices. A common way, good enough for a short exercise:</p>
+<div class="box trap"><span class="tag">Traps</span>
   <ul>
-    <li><strong>Volume</strong> = change in total quantity × last year's average price.</li>
-    <li><strong>Price</strong> = change in price of each product × this year's quantity of that product, holding the mix story separate if the question asks.</li>
-    <li><strong>Mix</strong> = the residual, so the three effects add to the change in revenue.</li>
+    <li>Churn uses the <strong>opening</strong> number, not the closing one. A customer-count churn is not a revenue churn.</li>
+    <li><strong>NRR excludes new logos.</strong> The book can grow while the old customers shrink.</li>
+    <li>ARR is recurring revenue annualised at a date. It is not the year's revenue, and it excludes setup fees.</li>
+    <li>Volume + price + cross must equal the change in revenue. If they do not, one term is missing.</li>
+    <li>Do not run-rate a site that is already mature. Do not double a ramp-up half-year if the ramp is not linear. Like-for-like drops the new site. It does not annualise it.</li>
   </ul>
-  <p>Say which convention you used. On a one-hour paper, show the two formulas and the residual.</p>
-</div>
-<div class="box ex"><span class="tag">Example · two products</span>
-  <div class="tbl-wrap"><table>
-    <tr><th></th><th class="num">Q last year</th><th class="num">P last year</th><th class="num">Q this year</th><th class="num">P this year</th></tr>
-    <tr><td>Standard</td><td class="num">100</td><td class="num">10</td><td class="num">90</td><td class="num">11</td></tr>
-    <tr><td>Premium</td><td class="num">20</td><td class="num">30</td><td class="num">40</td><td class="num">30</td></tr>
-  </table></div>
-  <p>Revenue 1,600 → 2,190. Change <strong>+590</strong>.</p>
-  <ul>
-    <li>Standard: revenue 1,000 → 990. Volume (90−100)×10 = −100. Price (11−10)×100 = +100. Cross (11−10)×(90−100) = −10. Sum −10.</li>
-    <li>Premium: volume (40−20)×30 = +600. Price 0. Cross 0.</li>
-    <li>Total volume +500, price +100, cross −10. Sum +590.</li>
-  </ul>
-  <p>Reading for a buyer: almost all the growth is <strong>more premium units</strong>, not a price rise on the core product. The core volume fell. That is a mix story, and it is what a PVM slide is for.</p>
 </div>
 <div class="box fr"><span class="tag">Lecture d'un P&amp;L du slide</span>
-  <p>Dans le cours, un mini compte de résultat passe de 49,9 à 52,8 de ventes (+5,8%) et la marge brute tient. L'EBITDA tombe de 16,4 à 13,1, et le taux de 33% à 24,7%. Le coupable affiché est le crédit d'impôt recherche : 6,1 puis 2,1. La croissance du chiffre d'affaires ne raconte pas la baisse du résultat. Tu cherches la ligne qui bouge, pas la ligne du haut.</p>
-</div>
-
-<h2 id="runrate">Run-rate and like-for-like</h2>
-<div class="box key"><span class="tag">Must know · this is a quality-of-earnings adjustment</span>
-  <p>A store, a product, a site or a hire that opened during the year has not earned a full normal year. The <strong>run-rate</strong> puts that unit at the margin it earns once it is mature, and the gap versus what was actually booked is an adjustment to EBITDA.</p>
-  <p class="formula">Run-rate adjustment = mature margin of the new unit − margin actually booked</p>
-  <p><strong>Like-for-like</strong> answers a different question: growth of the network that was already open, without new openings, closures, or a change of perimeter. You do not annualise. You compare the same stores over the same months.</p>
-</div>
-<div class="box ex"><span class="tag">Example</span>
-  <p>A shop opened on 1 July. Second-half EBITDA booked: 0.4. Mature shops earn 1.2 a year. The half-year is not half of mature (ramps are slow), so you do not just double 0.4.</p>
-  <p>If management's evidence is that a mature shop does 1.2, the full-year run-rate adjustment is <strong>+0.8</strong> on top of the 0.4 already in the year (you are replacing a partial year with a normal year). Say so in the bridge: "annualisation of the July opening to a mature 1.2". If you cannot support the 1.2, you do not book the adjustment. The slide's point is exactly that: the run-rate sits inside adjusted EBITDA, on a hypothesis you can defend.</p>
-</div>
-<div class="box trap"><span class="tag">Trap</span>
-  <p>Do not run-rate a unit that is already mature. Do not like-for-like a perimeter change: that is a pro forma, which is a different line (see the M&amp;A session, sustainability adjustments). Doubling a ramp-up half-year overstates the case when the ramp is not linear.</p>
-</div>
-
-<h2 id="sources">Sources, internal and external</h2>
-<div class="vs">
-  <div><h4>Inside the company</h4><p>FEC and general ledger. Sales database. Invoices and subscriptions. Purchases, stock, warehouses. CRM: contract, segment, claims.</p></div>
-  <div><h4>Outside</h4><p>INSEE and open data. Commodity prices and interest rates. Competitors via Diane, Capital IQ, Bloomberg. Web traffic and reviews, when the question is reputation or audience.</p></div>
-</div>
-<div class="box mi"><span class="tag">Examples they showed, you do not memorise the maps</span>
-  <p>Clinics: public data plus INSEE to see the competitive map and possible targets. Retail: catchment area and store KPIs. Care homes: site-by-site ramp-up, to challenge the business plan. Hotels, after the deal: reviews and language processing, to test whether a label changed the ratings. The exam point is the <em>question</em> each dataset answers, not the screenshot.</p>
-</div>
-
-<h2 id="link">How this session plugs into the price</h2>
-<div class="box key"><span class="tag">Must know</span>
-  <p>Adjusted EBITDA is the number a multiple is applied to. Data analytics is how you defend the adjustments:</p>
-  <ul>
-    <li>PVM tells you if the margin is a price that will stick or a mix that will reverse.</li>
-    <li>Cohorts and churn tell you if the customer book is the asset they say it is.</li>
-    <li>Run-rate and like-for-like stop you paying a multiple of a partial year, or of a growth rate inflated by openings.</li>
-    <li>The basis of preparation tells the buyer the accounts were tied out before anyone argued.</li>
-  </ul>
+  <p>Ventes 49,9 → 52,8, mais EBITDA 16,4 → 13,1. Le crédit d'impôt recherche passe de 6,1 à 2,1. La croissance du chiffre d'affaires n'explique pas la baisse du résultat. Tu cherches la ligne qui bouge.</p>
 </div>
 
 <h2 id="selftest">Self-test</h2>
 <div class="quiz">
-<details><summary>ETL, in order, and why the middle step is the risky one.</summary><div>Extract, transform, load. The transform changes the data. Without an audit trail you cannot defend the number, including when an AI did the mapping.</div></details>
-<details><summary>Flat file, dimension, star.</summary><div>Flat file: one table, one row one fact. Dimension: descriptive attributes, linked by a key. Star: facts in the centre, dimensions around them. Grain in the slides: customer × product × period × entity.</div></details>
-<details><summary>When do you reconcile?</summary><div>After the model exists and before you conclude. Against the source and against the financial statements.</div></details>
-<details><summary>Opening ARR 100, new 18, expansion 12, contraction 5, churn 9. Closing ARR and NRR?</summary><div>Closing 116. NRR = 98%. New logos are in ARR and out of NRR.</div></details>
-<details><summary>One product: quantity 100 to 80, price 10 to 12. Split the revenue change.</summary><div>Revenue 1,000 to 960, change −40. Volume (80−100)×10 = −200. Price (12−10)×100 = +200. Cross (2)×(−20) = −40. Sum −40.</div></details>
-<details><summary>Run-rate versus like-for-like.</summary><div>Run-rate replaces a partial, immature period with the mature margin. Like-for-like keeps only the stores (or products) open in both periods, and does not annualise.</div></details>
-<details><summary>A chart for "what explains the EBITDA drop" versus "the share of sales by channel".</summary><div>A bridge for the drop. A stacked bar or doughnut for the share.</div></details>
-<details><summary>Name the tool for preparation and the tool for the model.</summary><div>Alteryx or Power Query to prepare. Power Pivot (or the internal model) to model. Excel or Power BI to show it.</div></details>
+<details><summary>Order of work, and why transform is the risky step.</summary><div>Extract, transform, load, reconcile, then the chart. Transform changes the data. Without a trail you cannot defend the number.</div></details>
+<details><summary>Where do new logos go?</summary><div>Inside closing ARR. Outside NRR.</div></details>
+<details><summary>Run-rate versus like-for-like.</summary><div>Run-rate replaces a partial immature period with the mature margin. Like-for-like compares only what was open in both periods, and does not annualise.</div></details>
 </div>
 
-<h2 id="exercises">Exercises</h2>
+<h2 id="exercises">Short numericals</h2>
+<p>Practice in the form of a short exam question. Not a class correction: this session has none.</p>
 
 <article class="exo">
-  <div class="exo-head"><span class="n">EX 1</span><h3>Read a customer book</h3></div>
+  <div class="exo-head"><span class="n">EX 1</span><h3>A customer book</h3></div>
   <div class="exo-body">
-    <p>A software company. Opening ARR €8.0m from 80 customers. During the year: 10 new customers at €0.10m ARR each, upsell €0.6m, downgrades €0.2m, 8 customers leave with a combined ARR of €0.9m. Gross margin 80%.</p>
+    <p>Opening ARR €8.0m, from 80 customers. During the year: 10 new customers at €0.10m ARR each, upsell €0.6m, downgrades €0.2m, 8 customers leave with a combined ARR of €0.9m. Gross margin 80%.</p>
     <ol>
       <li>Closing ARR and NRR.</li>
-      <li>Customer churn and a crude LTV of an opening customer, using opening ARR.</li>
-      <li>One sentence a buyer should write in the report.</li>
+      <li>Customer churn, and a crude LTV per opening customer.</li>
+      <li>One sentence for the buyer.</li>
     </ol>
-    <details><summary>Correction</summary><div>
+    <details><summary>Correction and how to get there</summary><div>
       <div class="box ex"><span class="tag">Answer</span>
-        <p>New ARR = 1.0. Closing = 8.0 + 1.0 + 0.6 − 0.2 − 0.9 = <strong>8.5</strong>. NRR = (8.0 + 0.6 − 0.2 − 0.9) / 8.0 = <strong>93.75%</strong>. Customer churn = 8/80 = <strong>10%</strong>. Opening margin = 8.0 × 80% = 6.4, so about €0.080m per customer. LTV ≈ 0.080 / 0.10 = <strong>€0.80m</strong> per customer. Sentence: the book grew by 0.5 only because of new logos; the customers already owned shrank, so a multiple of "growth" overstates the quality of the base.</p>
+        <p>Closing ARR <strong>8.5</strong>. NRR <strong>93.75%</strong>. Customer churn <strong>10%</strong>. LTV <strong>€0.80m</strong> per customer. The book grew only because of new logos. The customers already owned shrank, so a multiple of "growth" overstates the base.</p>
       </div>
       <div class="box fr"><span class="tag">Méthode</span>
-        <p>NRR exclut les nouveaux. Le churn clients utilise l'effectif d'ouverture, pas le revenu. Le LTV grossier = marge annuelle / churn. Tu le dis « grossier » : il suppose un churn stable et pas de croissance de revenu par client.</p>
+        <ol>
+          <li>Nouveaux = 10 × 0,10 = 1,0. Closing ARR = 8,0 + 1,0 + 0,6 − 0,2 − 0,9 = <strong>8,5</strong>.</li>
+          <li>NRR ignore les nouveaux : (8,0 + 0,6 − 0,2 − 0,9) / 8,0 = 7,5 / 8,0 = <strong>93,75%</strong>. Sous 100%, l'ancien portefeuille rétrécit.</li>
+          <li>Churn clients = 8 / 80 = <strong>10%</strong>. Tu divises par l'ouverture, pas par la clôture. Marge d'ouverture = 8,0 × 80% = 6,4, soit 0,080 par client. LTV ≈ 0,080 / 0,10 = <strong>0,80</strong>. Tu écris « grossier » : churn stable, pas de hausse de revenu par client.</li>
+        </ol>
       </div>
     </div></details>
   </div>
 </article>
 
 <article class="exo">
-  <div class="exo-head"><span class="n">EX 2</span><h3>A price-volume bridge, then a run-rate</h3></div>
+  <div class="exo-head"><span class="n">EX 2</span><h3>Price, volume, and a run-rate</h3></div>
   <div class="exo-body">
-    <p>One product. Last year 50,000 units at €20. This year 60,000 units at €18. Separately, a shop opened on 1 October. It contributed EBITDA of €0.1m in the fourth quarter. Mature shops contribute €0.6m a year. Management can show that the ramp reaches €0.6m by month 12.</p>
+    <p>One product. Last year 50,000 units at €20. This year 60,000 units at €18. Separately, a shop opened on 1 October. Fourth-quarter EBITDA booked: €0.1m. A mature shop earns €0.6m a year, and management can show that this one reaches that level by month 12.</p>
     <ol>
-      <li>Split the revenue change into volume, price and cross term.</li>
+      <li>Split the revenue change into volume, price and cross.</li>
       <li>The run-rate adjustment to this year's EBITDA.</li>
-      <li>Why this is not a like-for-like question.</li>
+      <li>Why this shop is not a like-for-like adjustment.</li>
     </ol>
-    <details><summary>Correction</summary><div>
+    <details><summary>Correction and how to get there</summary><div>
       <div class="box ex"><span class="tag">Answer</span>
-        <p>Revenue 1.00m → 1.08m, change +0.08m. Volume (10,000)×20 = +200,000. Price (−2)×50,000 = −100,000. Cross (−2)×10,000 = −20,000. Sum +80,000. Growth is volume, given away in price. Run-rate: mature 0.6 minus the 0.1 already booked = <strong>+0.5</strong> on adjusted EBITDA, and only if the 0.6 is evidenced. Like-for-like would drop this shop from both periods because it was not open last year. It does not annualise it.</p>
+        <p>Revenue 1.00m → 1.08m. Volume <strong>+200,000</strong>, price <strong>−100,000</strong>, cross <strong>−20,000</strong>. Sum +80,000. Run-rate <strong>+0.5</strong>. Like-for-like would drop the shop, not annualise it.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>CA : 50 000 × 20 = 1 000 000, puis 60 000 × 18 = 1 080 000. Écart +80 000.</li>
+          <li>Volume = (60 000 − 50 000) × 20 = <strong>+200 000</strong>. Prix = (18 − 20) × 50 000 = <strong>−100 000</strong>. Croisé = (18 − 20) × (60 000 − 50 000) = <strong>−20 000</strong>. Somme = +80 000. Tu vérifies que les trois termes retombent sur l'écart. Lecture : la croissance est du volume, donné en prix.</li>
+          <li>Run-rate = marge mature − marge déjà dans l'année = 0,6 − 0,1 = <strong>+0,5</strong> sur l'EBITDA ajusté. Tu ne doubles pas 0,1 : un trimestre d'ouverture n'est pas un quart d'une année mature. Sans preuve du 0,6, tu ne livres pas l'ajustement.</li>
+          <li>Le like-for-like compare les magasins ouverts les deux années. Celui-ci n'existait pas l'an dernier, donc il sort des deux périodes. Il ne s'annualise pas.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 3</span><h3>Two products, so the mix shows up</h3></div>
+  <div class="exo-body">
+    <div class="tbl-wrap"><table>
+      <tr><th></th><th class="num">Q last year</th><th class="num">P last year</th><th class="num">Q this year</th><th class="num">P this year</th></tr>
+      <tr><td>Standard</td><td class="num">100</td><td class="num">10</td><td class="num">90</td><td class="num">11</td></tr>
+      <tr><td>Premium</td><td class="num">20</td><td class="num">30</td><td class="num">40</td><td class="num">30</td></tr>
+    </table></div>
+    <p>Split the change in revenue. Then say, in one line, what a buyer should remember.</p>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Revenue 1,600 → 2,190, change <strong>+590</strong>. Volume <strong>+500</strong>, price <strong>+100</strong>, cross <strong>−10</strong>. Almost all the growth is more premium units. The core product lost volume.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Ancien CA = 100×10 + 20×30 = 1 000 + 600 = 1 600. Nouveau = 90×11 + 40×30 = 990 + 1 200 = 2 190. Écart +590.</li>
+          <li>Standard : volume (90−100)×10 = −100. Prix (11−10)×100 = +100. Croisé (11−10)×(90−100) = −10. Somme −10, ce qui colle à 1 000 → 990.</li>
+          <li>Premium : volume (40−20)×30 = +600. Prix 0. Croisé 0.</li>
+          <li>Total : volume +500, prix +100, croisé −10. Somme +590. Le cœur a perdu du volume. La croissance vient des unités premium, pas d'une hausse de prix du produit standard.</li>
+        </ol>
       </div>
     </div></details>
   </div>
