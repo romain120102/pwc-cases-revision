@@ -206,3 +206,11 @@ tr.total td{font-weight:700; border-top:2px solid var(--ink)}
 .qnav button,.check{font-family:var(--display); font-weight:700; background:var(--ink); color:#fff; border:0; border-radius:8px; padding:10px 14px; cursor:pointer}
 .why{margin-top:12px; background:var(--fr-bg); border-left:6px solid var(--fr); padding:10px 12px; border-radius:8px}
 .score{font-family:var(--mono); font-size:.85rem}
+
+/* Source tag on each exercise: case / slide example / course */
+.src{font-size:.72rem; font-weight:800; letter-spacing:.02em; padding:2px 8px; border-radius:99px; border:1.5px solid; white-space:normal}
+.exo-head .src{margin-left:auto}
+.src-case{background:#FFE8CC; color:#8A4B00; border-color:#E08A1E}
+.src-slide{background:#DCEBFF; color:#1E4F8F; border-color:#4A86D4}
+.src-course{background:#EEEFF2; color:#4A4F59; border-color:#A9AEB8}
+.src-legend{background:#FFFBF2; border:1px solid #F0DDB8; border-radius:8px; padding:10px 14px; line-height:1.9}
