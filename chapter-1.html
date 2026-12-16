@@ -305,6 +305,101 @@
   </div>
 </article>
 
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 4</span><h3>Full relief-from-royalty brand, then goodwill</h3></div>
+  <div class="exo-body">
+    <p>A buyer takes 100% of a shampoo company on 1 January N+1. You must value the brand <strong>Lumia</strong> (shampoo, sold in Europe). Indefinite life.</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Royalty comp</th><th>Product</th><th>Region</th><th class="num">Rate</th></tr>
+      <tr><td>Hairline</td><td>Shampoo</td><td>Europe</td><td class="num">3.0%</td></tr>
+      <tr><td>Silka</td><td>Conditioner</td><td>Europe</td><td class="num">6.0%</td></tr>
+      <tr><td>Rio Verde</td><td>Shampoo</td><td>Brazil</td><td class="num">1.5%</td></tr>
+      <tr><td>Nordwash</td><td>Shampoo</td><td>Europe</td><td class="num">4.0%</td></tr>
+    </table></div>
+    <p>Lumia sales: N+1 <strong>€200m</strong>, N+2 <strong>€210m</strong>, N+3 <strong>€220m</strong>. Tax <strong>25%</strong>. Discount rate <strong>8%</strong>, mid-year convention. Terminal growth <strong>2%</strong>. Terminal value: Gordon on the terminal-year after-tax royalty (N+3 sales × 1.02), discounted with the <strong>same factor as the last explicit year</strong> (period 2.5), as in the Colrate correction.</p>
+    <ol>
+      <li>Royalty rate to use.</li>
+      <li>After-tax royalty and present value for N+1, N+2, N+3.</li>
+      <li>Terminal value and its present value.</li>
+      <li>Fair value of the brand.</li>
+      <li>Cash price <strong>€260m</strong>, no earn-out. Deal fees <strong>€5m</strong>. Book equity <strong>€80m</strong>. Other fair values: patent <strong>€15m</strong>, software <strong>€5m</strong>. Residual goodwill?</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Rate <strong>3.5%</strong>. After-tax royalties 5.25 / 5.51 / 5.78, PV 5.05 / 4.91 / 4.76 (explicit total <strong>14.73</strong>). Terminal value <strong>98.18</strong>, PV <strong>80.99</strong>. Brand <strong>95.7</strong>. Goodwill <strong>64.3</strong>.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Tu gardes seulement le même produit (shampooing) <strong>et</strong> la même zone (Europe) : Hairline 3% et Nordwash 4%. Silka est un autre produit, Rio Verde un autre pays : rejetés. Taux = (3% + 4%) / 2 = <strong>3,5%</strong>.</li>
+          <li>N+1 : 200 × 3,5% = 7,00. Après impôt : 7 × 0,75 = <strong>5,25</strong>. Facteur milieu d'année : 1 / 1,08<sup>0,5</sup> = 1 / 1,0392 = 0,9623. PV = 5,25 × 0,9623 = <strong>5,05</strong>.</li>
+          <li>N+2 : 210 × 3,5% = 7,35 → × 0,75 = <strong>5,51</strong> (5,5125). Facteur 1 / 1,08<sup>1,5</sup> = 1 / 1,1224 = 0,8910. PV = <strong>4,91</strong>.</li>
+          <li>N+3 : 220 × 3,5% = 7,70 → × 0,75 = <strong>5,78</strong> (5,775). Facteur 1 / 1,08<sup>2,5</sup> = 1 / 1,2122 = 0,8250. PV = <strong>4,76</strong>. Total explicite = <strong>14,73</strong> (en gardant les décimales).</li>
+          <li>Année terminale : ventes 220 × 1,02 = 224,4. Redevance 224,4 × 3,5% = 7,854 → après impôt × 0,75 = <strong>5,89</strong> (5,8905). Gordon : 5,8905 / (8% − 2%) = 5,8905 / 0,06 = <strong>98,18</strong>. Convention Colrate : même facteur que la dernière année explicite (0,8250, période 2,5). PV = 98,175 × 0,8250 = <strong>80,99</strong>.</li>
+          <li>Marque = 14,73 + 80,99 = <strong>95,7</strong>. Presque tout vient de la valeur terminale : c'est normal pour une marque à durée indéfinie.</li>
+          <li>Les 5 de frais : en charges, pas dans le prix. Prix = <strong>260</strong>. Excédent = 260 − 80 = 180. Identifié = 95,7 + 15 + 5 = 115,7. Goodwill = 180 − 115,7 = <strong>64,3</strong>.</li>
+        </ol>
+      </div>
+      <div class="box trap"><span class="tag">Trap</span>
+        <p>Gordon prend la redevance <strong>de l'année d'après</strong> (× 1,02), après impôt. Ne pas actualiser la valeur terminale une année de plus : dans la correction Colrate, elle prend le facteur de N+5 (4,5 ans).</p>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 5</span><h3>WACC, then pick the IRR</h3></div>
+  <div class="exo-body">
+    <p><strong>A.</strong> Risk-free rate <strong>2.5%</strong>. Market risk premium <strong>6.0%</strong>. Industry beta <strong>0.95</strong>. Size premium <strong>1.0%</strong>. Spread on government bonds <strong>2.0%</strong>. Tax <strong>25%</strong>. Gearing D / (D + E) <strong>25%</strong>. Compute Ke, Kd after tax, the WACC, and the rounded WACC (to the whole percent, as Colrate rounds 6.93% to 7%).</p>
+    <p><strong>B.</strong> Price paid for 100% of equity: <strong>€500m</strong>. Net debt <strong>€120m</strong>. Provisions <strong>€30m</strong>. The business plan DCF gives an enterprise value of €742m at 6.1%, €698m at 7.9%, €650m at 10.4%. Which rate is the IRR? Compare it to the WACC. What does it mean?</p>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>A. Ke <strong>9.2%</strong>. Kd after tax <strong>3.375%</strong>. WACC <strong>7.74%</strong> → <strong>8%</strong>. B. IRR <strong>10.4%</strong> (650 − 120 − 30 = 500). Above the 8% WACC.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Ke = 2,5% + 0,95 × 6,0% + 1,0% = 2,5% + 5,7% + 1,0% = <strong>9,2%</strong>.</li>
+          <li>Kd avant impôt = 2,5% + 2,0% = 4,5%. Après impôt : 4,5% × (1 − 25%) = <strong>3,375%</strong>. La dette est déductible, d'où le (1 − impôt).</li>
+          <li>Gearing 25% : dette 25%, equity 75%. WACC = 9,2% × 0,75 + 3,375% × 0,25 = 6,90% + 0,84% = <strong>7,74%</strong>. Arrondi : <strong>8%</strong> (l'Excel Colrate fait un arrondi au point supérieur, ici même résultat).</li>
+          <li>Pont : valeur d'entreprise − dette nette − provisions = valeur des fonds propres. 742 − 150 = 592. 698 − 150 = 548. 650 − 150 = <strong>500</strong> = le prix. Le TRI est donc <strong>10,4%</strong>.</li>
+          <li>Lecture (question ouverte) : TRI 10,4% &gt; WACC 8%. À ce prix, le plan rapporte plus que le coût du capital. La comparaison mesure le <strong>risque intrinsèque du business plan</strong> : un écart important peut signaler un plan optimiste (risqué) ou un prix bas. Les synergies propres à l'acheteur sont exclues. Le TRI sert ensuite de <strong>taux de référence</strong> pour valoriser les incorporels, ajusté selon le risque de chaque actif.</li>
+        </ol>
+      </div>
+      <div class="box trap"><span class="tag">Trap</span>
+        <p>Gearing = dette / (dette + equity), pas dette / equity. Oublier les provisions dans le pont donne 650 − 120 = 530 ≠ 500.</p>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 6</span><h3>Amortisation schedule N+1 to N+5</h3></div>
+  <div class="exo-body">
+    <p>After the PPA you recognise: brand <strong>€120m</strong>, indefinite life. Patent <strong>€20m</strong>, 4 years. Customer relationships <strong>€30m</strong>, 10 years. Software <strong>€6m</strong>, 2 years. Goodwill <strong>€45m</strong>. Straight-line, full year from N+1. EBIT before the PPA: N+1 <strong>50</strong>, N+2 <strong>54</strong>, N+3 <strong>58</strong>, N+4 <strong>61</strong>, N+5 <strong>63</strong>.</p>
+    <ol>
+      <li>Yearly PPA charge N+1 to N+5.</li>
+      <li>EBIT after the PPA, each year.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Charge: <strong>11 / 11 / 8 / 8 / 3</strong>. EBIT after PPA: <strong>39 / 43 / 50 / 53 / 60</strong>.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Marque indéfinie et goodwill : <strong>0</strong> (test de dépréciation, pas d'amortissement).</li>
+          <li>Brevet : 20 / 4 = <strong>5</strong> par an de N+1 à N+4, puis 0 en N+5 (déjà totalement amorti).</li>
+          <li>Clients : 30 / 10 = <strong>3</strong> par an, les 5 années.</li>
+          <li>Logiciel : 6 / 2 = <strong>3</strong> en N+1 et N+2, puis 0.</li>
+          <li>Total : N+1 = 5 + 3 + 3 = <strong>11</strong>. N+2 = <strong>11</strong>. N+3 = 5 + 3 = <strong>8</strong>. N+4 = <strong>8</strong>. N+5 = 3 seulement = <strong>3</strong>.</li>
+          <li>EBIT : 50 − 11 = <strong>39</strong>. 54 − 11 = <strong>43</strong>. 58 − 8 = <strong>50</strong>. 61 − 8 = <strong>53</strong>. 63 − 3 = <strong>60</strong>.</li>
+        </ol>
+      </div>
+      <div class="box trap"><span class="tag">Trap</span>
+        <p>On n'amortit pas au-delà de la valeur : après 4 ans, le brevet ne coûte plus rien (c'est le MIN de l'Excel Colrate). Le goodwill de 45 n'entre jamais dans le tableau.</p>
+      </div>
+    </div></details>
+  </div>
+</article>
+
 </main>
 </div>
 <script src="assets/app.js"></script>

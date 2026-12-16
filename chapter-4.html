@@ -237,12 +237,12 @@
 </div>
 
 <h2 id="exercises">Short numericals</h2>
-<p>EX 1 is a new case in the KM form. EX 2 is the ABC bridge from the slides, from memory. EX 3 practises the two pension options and locked-box leakage.</p>
+<p>EX 1 is a new case in the KM form. EX 2 is the ABC bridge from the slides, from memory. EX 3 practises the two pension options and locked-box leakage. EX 4 is the real KM case, with the official treatments, taken all the way to a price. EX 5 is the target working capital (the "peg") from slide 74. EX 6 is the cash and debt definitions that turn EV into equity value.</p>
 
 <article class="exo">
   <div class="exo-head"><span class="n">EX 1</span><h3>From a list of facts to a price</h3></div>
   <div class="exo-body">
-    <p>You are buy-side. Reported EBITDA <strong>20</strong>. Reported net debt <strong>10</strong> (a positive 10 means debt you will deduct). Multiple <strong>8×</strong>. Working capital delivered <strong>5</strong>, target <strong>7</strong> (both already include the factored receivables put back, and use the payables as booked).</p>
+    <p>You are buy-side. Reported EBITDA <strong>20</strong>. Reported net debt <strong>10</strong> (a positive 10 means debt you will deduct). Multiple <strong>8×</strong>. Working capital delivered <strong>8</strong>, target <strong>7</strong> (both already include the factored receivables put back, and both count trade payables at the normal 60 days: the excess payables are dealt with in debt, not in WC).</p>
     <ul>
       <li>CIR of 2, recurring, booked in the tax line.</li>
       <li>CVAE of 1, booked in the tax line.</li>
@@ -261,13 +261,13 @@
     </ol>
     <details><summary>Correction and how to get there</summary><div>
       <div class="box ex"><span class="tag">Answer</span>
-        <p>Adjusted EBITDA <strong>24</strong>. Adjusted net debt <strong>18</strong>. Price <strong>172</strong>. The fire moves the price by 24. The stretched terms move it by 3.</p>
+        <p>Adjusted EBITDA <strong>24</strong>. Adjusted net debt <strong>18</strong>. Price <strong>175</strong>. The fire moves the price by 24. The stretched terms move it by 3.</p>
       </div>
       <div class="box fr"><span class="tag">Méthode</span>
         <ol>
           <li>EBITDA. CIR : produit d'exploitation classé à tort en impôt → <strong>+2</strong>. CVAE : taxe d'exploitation, position buy-side → <strong>−1</strong>. Frais de factoring : coût de financement → <strong>+1</strong>. Filiale au 1<sup>er</sup> juillet : il manque 6 mois sur 12, donc +6 × 6/12 = <strong>+3</strong>. Dans KM, NEY est au 30 septembre et le corrigé ajoute 8/12 (strictement, 9 mois manquent). Ici la date est le 1<sup>er</sup> juillet, donc la moitié. Incendie : tu retires le produit et tu neutralises la charge, net <strong>−3</strong> (tu ajoutes 2 et tu retires 5). Réorganisation exceptionnelle → <strong>+2</strong>. TVA récurrente : <strong>rien</strong>, c'est du BFR normal. Total = 20 + 2 − 1 + 1 + 3 − 3 + 2 = <strong>24</strong>.</li>
           <li>Dette. Factoring avec recours : <strong>+4</strong> (les créances reviennent). Délais fournisseurs : 9 × (1 − 60/90) = 9 × 1/3 = <strong>+3</strong>. Réorganisation : seule la part cash non payée, <strong>+1</strong>, parce que les 2 ont été sortis de l'EBITDA. Les compter en plus en dette serait un double comptage. TVA : rien. Dette ajustée = 10 + 4 + 3 + 1 = <strong>18</strong>.</li>
-          <li>EV = 24 × 8 = 192. Écart de BFR = 5 − 7 = −2. Prix = 192 − 18 − 2 = <strong>172</strong>.</li>
+          <li>EV = 24 × 8 = 192. Écart de BFR = 8 − 7 = +1. Prix = 192 − 18 + 1 = <strong>175</strong>. Attention au double comptage : les 3 de fournisseurs en trop sont soit en dette, soit dans le BFR, jamais les deux. Ici le BFR est calculé à 60 jours (donc sans les 3), et les 3 vont en dette. Si tu prenais le BFR « tel que comptabilisé » (8 − 3 = 5) <em>et</em> +3 en dette, tu trouverais 172 : faux, le vendeur paierait deux fois.</li>
           <li>L'incendie baisse l'EBITDA de 3, donc le prix de 3 × 8 = <strong>24</strong>. Les délais baissent le prix de <strong>3</strong>, euro pour euro. C'est pour ça que le temps passe sur la qualité du résultat.</li>
         </ol>
       </div>
@@ -310,6 +310,135 @@
           <li>Option B : pas de dette, mais on remplace la charge comptable (0,2) par le décaissement moyen (0,3) : EBITDA = 10 + 0,2 − 0,3 = 9,9. VE = 69,3. Prix = 69,3 − 5 = <strong>64,3</strong>.</li>
           <li>Double comptage : la charge reste dans l'EBITDA (10 × 7 = 70) <em>et</em> 2,5 en dette : 70 − 7,5 = <strong>62,5</strong>. L'acheteur paie 1,4 de moins (0,2 × 7) qu'en option A : il fait payer la même retraite deux fois au vendeur.</li>
           <li>Locked box : le prix est figé. Ce qui sort vers le vendeur entre la date du bilan et le closing est du <strong>leakage</strong> : dividende 1,0 + management fee 0,3 = 1,3, que le vendeur rembourse euro pour euro (indemnité prévue au SPA). Les salaires normaux ne sont pas du leakage (activité courante). Prix = 63,9 − 1,3 = <strong>62,6</strong>.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 4</span><h3>The real KM case, all the way to a price</h3></div>
+  <div class="exo-body">
+    <p>March 2019, you are <strong>buy-side</strong> on KM (Bondy). All figures in €m. The case gives the 13 facts. To get a single answer, add these <strong>assumptions</strong>: reported FY18 EBITDA <strong>10.0</strong>, reported net debt <strong>4.0</strong>, multiple <strong>8×</strong>. The extra figures in brackets are assumptions too.</p>
+    <ol>
+      <li>Prime Macron: an exceptional tax-free bonus. (Booked in FY18 for 0.15. It <em>replaced</em> the usual annual bonus of 0.10, which was not paid in FY18.)</li>
+      <li>Supplier terms: 60 days during the year (LME law), stretched to 90 days at year end. (Trade payables at 31.12.18: 3.0.)</li>
+      <li>Factoring line used for 2.0, KM bears the non-collection risk (with recourse). (Assume still 2.0 at 31.12.18. Factoring fees of 0.04 are inside EBITDA.)</li>
+      <li>New CFO for external growth: hiring cost 0.05 over the period.</li>
+      <li>Retirement commitment of 0.25, off balance sheet. (Annual retirement cost booked in EBITDA: 0.02. Expected average cash-out: 0.03 a year over 5 years.)</li>
+      <li>One year of normative tax loss carried forward. (Recoverable, tax saving 0.22 used next year, discount rate 10%. The buyer accepts it.)</li>
+      <li>Recurring net VAT credit of 0.1 (inputs at 20%, food sales at 5.5%).</li>
+      <li>CIR of 0.1, recurring, booked in taxes.</li>
+      <li>CVAE of 0.07, booked as a tax expense.</li>
+      <li>Fire in FY18: extra warehouse costs 2.0, insurance indemnities 5.0, both in FY18 P&amp;L.</li>
+      <li>Brand licence: 0.05 a year paid for 2 years, product marginal and likely to be discontinued. (The product's FY18 margin: 0.02.)</li>
+      <li>NEY (Brazil) bought on 30 September 2018. FY18 EBITDA about 2.0 (sales 10.0).</li>
+      <li>Reorganisation after NEY: 2.0 of costs, half of it cash. (All 2.0 is booked in FY18 EBITDA. The 1.0 of cash is still unpaid at closing.)</li>
+    </ol>
+    <p>The SPA target working capital is the FY18 year-end WC, normalised. FY18 year-end WC as booked: <strong>2.0</strong> (receivables net of factoring, payables at 90 days). Adjusted WC delivered at closing: <strong>4.6</strong>. Use pension option A (commitment in debt). Round NEY to 2 decimals.</p>
+    <ol>
+      <li>For each of the 13 items: category (accounting / recurrence / sustainability EBITDA adjustment, debt-like / cash-like, WC normalisation, or nothing) and sign and amount.</li>
+      <li>Adjusted EBITDA.</li>
+      <li>Adjusted net debt.</li>
+      <li>Target WC, then the price.</li>
+      <li>The price with pension option B instead. And with NEY at 9/12.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Adjusted EBITDA <strong>10.55</strong>. EV <strong>84.40</strong>. Adjusted net debt <strong>7.05</strong>. Target WC <strong>5.0</strong>, WC adjustment <strong>−0.4</strong>. Price <strong>76.95</strong>. Option B: 76.96. NEY at 9/12: 78.31.</p>
+        <div class="tbl-wrap"><table>
+          <tr><th>#</th><th>Item</th><th>Category</th><th class="num">EBITDA</th><th class="num">Net debt</th></tr>
+          <tr><td>1</td><td>Prime Macron</td><td>Recurrence, only the excess over the normal bonus</td><td class="num">+0.05</td><td class="num">—</td></tr>
+          <tr><td>2</td><td>Suppliers 90 days</td><td>WC normalisation (target at 60 days)</td><td class="num">—</td><td class="num">—</td></tr>
+          <tr><td>3</td><td>Factoring with recourse</td><td>Debt-like + receivables back in WC; fees out of EBITDA (recurrence)</td><td class="num">+0.04</td><td class="num">+2.00</td></tr>
+          <tr><td>4</td><td>CFO hiring</td><td>Recurrence</td><td class="num">+0.05</td><td class="num">—</td></tr>
+          <tr><td>5</td><td>Pension 0.25 (option A)</td><td>Debt-like + annual cost out of EBITDA</td><td class="num">+0.02</td><td class="num">+0.25</td></tr>
+          <tr><td>6</td><td>Tax loss</td><td>Cash-like, discounted</td><td class="num">—</td><td class="num">−0.20</td></tr>
+          <tr><td>7</td><td>VAT credit</td><td>Nothing (normal recurring WC)</td><td class="num">—</td><td class="num">—</td></tr>
+          <tr><td>8</td><td>CIR</td><td>Accounting</td><td class="num">+0.10</td><td class="num">—</td></tr>
+          <tr><td>9</td><td>CVAE</td><td>Accounting (buy-side)</td><td class="num">−0.07</td><td class="num">—</td></tr>
+          <tr><td>10</td><td>Fire</td><td>Recurrence: +2.0 costs, −5.0 indemnities</td><td class="num">−3.00</td><td class="num">—</td></tr>
+          <tr><td>11</td><td>Licence</td><td>Sustainability (product dropped): +0.05 licence, −0.02 margin</td><td class="num">+0.03</td><td class="num">—</td></tr>
+          <tr><td>12</td><td>NEY</td><td>Sustainability (full year): 2.0 × 8/12</td><td class="num">+1.33</td><td class="num">—</td></tr>
+          <tr><td>13</td><td>Reorganisation</td><td>Recurrence; unpaid cash debt-like</td><td class="num">+2.00</td><td class="num">+1.00</td></tr>
+          <tr class="total"><td></td><td>Total</td><td></td><td class="num">+0.55</td><td class="num">+3.05</td></tr>
+        </table></div>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Pour chaque fait, pose deux questions : « est-ce que ça change ce que l'entreprise gagne <em>chaque année</em> ? » → EBITDA. « Est-ce que l'acheteur devra sortir (ou récupérer) du cash pour quelque chose du passé ? » → dette (ou cash-like). Si ni l'un ni l'autre : BFR ou rien.</li>
+          <li>Prime Macron : la prime (0,15) a remplacé le bonus habituel (0,10). Un bonus normal reviendra chaque année, il doit rester dans l'EBITDA. Tu n'enlèves que l'excédent exceptionnel : 0,15 − 0,10 = <strong>+0,05</strong> (recurrence).</li>
+          <li>Factoring avec recours : les 2,0 de créances cédées restent un risque de KM, c'est un emprunt déguisé → <strong>+2,0 en dette</strong>, et les créances reviennent dans le BFR. Les frais (0,04) sont un coût de financement → <strong>+0,04</strong> d'EBITDA.</li>
+          <li>CFO <strong>+0,05</strong>. Retraite option A : <strong>+0,25</strong> en dette et on sort la charge annuelle de l'EBITDA, <strong>+0,02</strong> (sinon double comptage).</li>
+          <li>Déficit reportable : l'économie d'impôt de 0,22 arrive dans un an, actualisée à 10 % : 0,22 / 1,10 = <strong>0,20</strong>. C'est du « presque cash » : il <em>réduit</em> la dette, <strong>−0,20</strong>. C'est surtout un argument du vendeur ; l'acheteur vérifie d'abord qu'il est récupérable.</li>
+          <li>TVA : crédit récurrent, normal pour l'activité → <strong>rien</strong>. CIR : produit d'exploitation mal classé → <strong>+0,10</strong>. CVAE : taxe d'exploitation, côté acheteur on la remet dans l'EBITDA → <strong>−0,07</strong>.</li>
+          <li>Incendie : on neutralise les deux, +2,0 (coûts) − 5,0 (indemnités) = <strong>−3,0</strong>. Le vendeur a « gagné » 3 grâce à l'incendie, ça ne se reproduira pas.</li>
+          <li>Licence : produit abandonné, on enlève le coût (+0,05) et la marge qu'il rapporte (−0,02) → <strong>+0,03</strong>.</li>
+          <li>NEY : le corrigé officiel ajoute 2,0 × 8/12 = 1,333 → <strong>+1,33</strong>. Remarque : achat au 30 septembre, donc strictement 9 mois manquent (2,0 × 9/12 = 1,5). À l'examen, suis le corrigé et signale l'écart en une ligne.</li>
+          <li>Réorganisation : coût exceptionnel → <strong>+2,0</strong> d'EBITDA. Le 1,0 de cash pas encore payé sera payé par l'acheteur → <strong>+1,0</strong> en dette. Le 1,0 non-cash ne va pas en dette.</li>
+          <li>EBITDA ajusté = 10,0 + 0,05 + 0,04 + 0,05 + 0,02 + 0,10 − 0,07 − 3,0 + 0,03 + 1,33 + 2,0 = <strong>10,55</strong>. VE = 10,55 × 8 = <strong>84,40</strong>.</li>
+          <li>Dette nette ajustée = 4,0 + 2,0 + 0,25 + 1,0 − 0,20 = <strong>7,05</strong>.</li>
+          <li>BFR cible : on part du BFR fin FY18 tel que comptabilisé (2,0). On remet les créances affacturées (+2,0). Fournisseurs : à 90 jours ils valent 3,0, à 60 jours ils vaudraient 3,0 × 60/90 = 2,0, soit 1,0 de trop qui baisse artificiellement le BFR → on ajoute <strong>+1,0</strong>. Cible = 2,0 + 2,0 + 1,0 = <strong>5,0</strong>. Écart = 4,6 − 5,0 = <strong>−0,4</strong>.</li>
+          <li>Prix = 84,40 − 7,05 − 0,4 = <strong>76,95</strong>.</li>
+          <li>Option B : pas de dette retraite (7,05 − 0,25 = 6,80), et dans l'EBITDA on remplace la charge 0,02 par le cash moyen 0,03 : 10,55 − 0,02 − 0,01 = 10,52. VE = 84,16. Prix = 84,16 − 6,80 − 0,4 = <strong>76,96</strong>. NEY à 9/12 : EBITDA 10,55 − 1,33 + 1,50 = 10,72, VE = 85,76, prix = 85,76 − 7,05 − 0,4 = <strong>78,31</strong> (chaque euro d'EBITDA vaut 8 euros de prix).</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 5</span><h3>Target working capital (the peg), slide 74</h3></div>
+  <div class="exo-body">
+    <p>Completion-accounts deal. Month-end adjusted NWC of the target over FY19, in €m:</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th></tr>
+      <tr><td class="num">50</td><td class="num">46</td><td class="num">52</td><td class="num">58</td><td class="num">62</td><td class="num">68</td><td class="num">64</td><td class="num">56</td><td class="num">52</td><td class="num">48</td><td class="num">44</td><td class="num">32</td></tr>
+    </table></div>
+    <p>DD finding: at 31 December the seller delayed supplier payments. Payables were <strong>4</strong> higher than at normal terms. The SPA target is the average normalised monthly NWC. Adjusted NWC delivered at closing: <strong>45</strong>.</p>
+    <ol>
+      <li>Normalise December and compute the target NWC.</li>
+      <li>The price adjustment. Who pays whom?</li>
+      <li>The target without the normalisation, and with December alone as the target. Who would each one favour?</li>
+      <li>In one line: completion accounts versus locked box for working capital.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Target <strong>53</strong>. Adjustment 45 − 53 = <strong>−8</strong>: the price drops by 8, the seller "pays" the buyer (the slide 74 example). Without normalisation: target 52.67, adjustment −7.67 (seller gains 0.33). December alone: target 36, adjustment <strong>+9</strong>, a big gift to the seller. Locked box: no WC true-up at closing, the price is fixed on the locked-box balance sheet and only leakage is recovered; completion accounts: WC delivered is measured at closing and compared with the target.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Décembre : les fournisseurs gonflés de 4 font baisser le BFR de 4. BFR normal = 32 + 4 = <strong>36</strong>.</li>
+          <li>Somme des 12 mois normalisés : 50 + 46 + 52 + 58 + 62 + 68 + 64 + 56 + 52 + 48 + 44 + 36 = 636. Moyenne = 636 / 12 = <strong>53</strong>. On prend une moyenne sur 12 mois pour lisser la saisonnalité (pic en juin, creux en décembre).</li>
+          <li>Prix = VE ajustée − dette nette ajustée + (BFR livré − BFR cible). Ici 45 − 53 = <strong>−8</strong> : le vendeur livre moins de BFR que la normale, l'acheteur devra le refinancer, donc le prix baisse de 8, euro pour euro.</li>
+          <li>Sans normaliser : (636 − 4) / 12 = 632 / 12 = 52,67 → écart −7,67. La cible est plus basse, ça favorise le <strong>vendeur</strong> (0,33). C'est exactement la manipulation citée en slide 72 : retarder les fournisseurs pour baisser la cible.</li>
+          <li>Décembre seul (36) : 45 − 36 = <strong>+9</strong>, l'acheteur paierait 9 de plus. Le vendeur veut une cible basse, l'acheteur une cible haute : la moyenne normalisée tranche.</li>
+          <li>Locked box : prix figé sur un bilan passé, pas d'ajustement de BFR au closing, seulement le leakage. Completion accounts : bilan au closing, ajustement de BFR et de dette, puis prix final.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 6</span><h3>From EV to equity: what counts as cash and debt</h3></div>
+  <div class="exo-body">
+    <p>Adjusted EV <strong>100</strong>. Bank statement cash <strong>12.0</strong>. Cheques issued but not yet cashed <strong>1.0</strong>. Of the cash, <strong>2.0</strong> sits in a subsidiary that cannot send it home, and <strong>0.5</strong> is a rent deposit. A money-market fund of <strong>3.0</strong>, redeemable at any time with no penalty. Bank loans <strong>20.0</strong>. An overdraft of <strong>1.5</strong>, booked in "other payables" in WC. The seller's draft says: net debt = 20 − 12 − 3 = 5, equity = 95.</p>
+    <ol>
+      <li>The buyer's definition of cash, line by line.</li>
+      <li>Adjusted net debt and equity value.</li>
+      <li>How much did the seller's draft overstate the price, and from which items?</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Cash <strong>11.5</strong>. Debt <strong>21.5</strong>. Net debt <strong>10.0</strong>. Equity <strong>90</strong>. The seller's 95 is 5 too high: cheques 1.0 + trapped cash 2.0 + rent deposit 0.5 + overdraft 1.5.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Cash = solde <strong>comptable</strong>, pas le relevé bancaire : 12,0 − 1,0 (chèques émis, l'argent va sortir) = 11,0. On enlève le cash piégé (−2,0) et le dépôt de loyer (−0,5) : l'acheteur ne peut pas s'en servir. = 8,5. On ajoute le cash-like disponible sans pénalité (+3,0). Cash = <strong>11,5</strong>.</li>
+          <li>Dette = prêts 20,0 + découvert 1,5 (un découvert est de la dette, pas du BFR) = <strong>21,5</strong>. Si tu le passes en dette, retire-le aussi du BFR : jamais les deux.</li>
+          <li>Dette nette = 21,5 − 11,5 = <strong>10,0</strong>. Valeur des titres = 100 − 10 = <strong>90</strong>.</li>
+          <li>Écart avec le vendeur : 95 − 90 = 5 = 1,0 + 2,0 + 0,5 + 1,5. Le vendeur veut une définition large du cash et étroite de la dette ; l'acheteur l'inverse. Tout se fixe dans les définitions du SPA.</li>
         </ol>
       </div>
     </div></details>
