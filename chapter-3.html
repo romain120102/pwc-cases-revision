@@ -14,12 +14,12 @@
 <header class="chap-head">
   <div class="eyebrow">Session 3 · Deals data analytics</div>
   <h1>Data analytics</h1>
-  <p class="lede">Not a coding course. The statements say how much. The data says why. You need the pipeline, the right analysis, and four small calculations. There is no corrected case in this session. The exercises are the practice.</p>
+  <p class="lede">Not a coding course. The statements say how much. The data says why. You need the pipeline, the deliverables, the right analysis and chart, and a few small calculations. There is no corrected case in this session. The exercises are the practice.</p>
   <div class="legend"><span class="chip key">Must know</span><span class="chip ex">Example</span><span class="chip fr">Français</span><span class="chip trap">Trap</span></div>
 </header>
 
 <div class="box fr"><span class="tag">Ce que tu dois savoir faire</span>
-  <p>Dire l'ordre du travail (extraire, nettoyer, réconcilier, puis seulement le graphique). Calculer un churn, un ARR, un NRR, un pont prix / volume, un run-rate. Relier le résultat à un ajustement d'EBITDA.</p>
+  <p>Dire l'ordre du travail (extraire, nettoyer, réconcilier, puis seulement le graphique). Calculer un churn, un ARR, un GRR et un NRR, un pont prix / volume / mix, un effet tickets × UPT × ASP, un run-rate. Citer les livrables (datapack, datacube) et le bon graphique. Relier le résultat à un ajustement d'EBITDA.</p>
 </div>
 
 <h2 id="pipeline">The pipeline</h2>
@@ -33,11 +33,48 @@
   <ul>
     <li><strong>ETL</strong> = extract, transform, load. No audit trail, no number in the report. That includes a column rewritten by an AI.</li>
     <li><strong>Flat file</strong> = one row, one fact. A <strong>dimension</strong> (customer, product, month) links by a key. <strong>Star</strong> = facts in the middle. Grain from the slides: product × customer × entity × period.</li>
-    <li>Prepare: Alteryx or Power Query. Model: Power Pivot. Show: Excel or Power BI.</li>
+    <li>Prepare: Alteryx or Power Query. Model: Power Pivot (or PwC internal tools). Show: Excel or Power BI. Python is also in the slides' toolbox.</li>
+    <li>Strictly, ETL is three steps (extract, transform, load). Reconciliation is its own check, against a <strong>source of truth</strong>: audited accounts or management key figures. It proves quality and completeness.</li>
   </ul>
 </div>
+<div class="box key"><span class="tag">Must know · three phases of a project (slide 10)</span>
+  <ol>
+    <li><strong>Data preparation &amp; modelling</strong> (analyst to senior). Alteryx turns raw management data into a flat file and dimension tables. Power Query + Power Pivot build the model.</li>
+    <li><strong>Reconciliation &amp; analysis</strong> (analyst to manager). Tie the model to the source of truth, then run the analyses. Which ones depends on the sector.</li>
+    <li><strong>Visualisation in the report</strong> (senior to partner). <strong>Q&amp;A with management</strong> validates the trends. Each analysis carries management's comments and the drivers.</li>
+  </ol>
+  <p><strong>Data modelling, 5 steps (slide 13):</strong> define the <strong>granularity</strong> (e.g. customer × product × month × entity) → <strong>map &amp; classify</strong> dimensions (segments, product families, geographies, channels) → <strong>calculate KPIs</strong> (revenue, volumes, average price, churn, retention, ARPU, margins, growth) → <strong>build relationships</strong> and aggregations → <strong>reconcile the output</strong> to the source data and the financial reporting.</p>
+  <p>Transform-step controls in the slides: diagnose missing or partial data, keep an <strong>audit trail</strong>, run regular reconciliations, use <strong>mapping tables</strong>. The goal is a <strong>single source of truth</strong>.</p>
+</div>
 <div class="box trap"><span class="tag">Trap</span>
-  <p>A chart that does not tie to the P&amp;L is not a finding. Reconcile before you conclude.</p>
+  <p>A chart that does not tie to the P&amp;L is not a finding. Reconcile before you conclude. Dimensions exist so you <strong>do not duplicate</strong> information in the flat file.</p>
+</div>
+
+<h2 id="sources">Data sources and techniques</h2>
+<div class="tbl-wrap"><table>
+  <tr><th>Company data (internal)</th><th>External data</th></tr>
+  <tr><td>Sales database (vintage, category, price, clients)</td><td>Open data: INSEE, government, local platforms</td></tr>
+  <tr><td>General balances and trial balances (accounts, opening / closing, debit / credit)</td><td>Web pure players, APIs (Google, Microsoft…)</td></tr>
+  <tr><td>HR database (seniority, performance, location)</td><td>Corporate databases: Diane, Capital IQ, Bloomberg</td></tr>
+  <tr><td>Purchases database (warehouses, stocks, shipping routes)</td><td>Market data: exchange rates, raw material prices</td></tr>
+  <tr><td>Transaction database (tickets, subscriptions, invoices)</td><td>Third-party industry datasets, bought</td></tr>
+</table></div>
+<p>Techniques named on slide 6: financial modelling, price and volume analysis, regression / correlation, multiple regression, clustering, spatial (geospatial) analytics, decision trees, natural language processing.</p>
+
+<h2 id="deal">Where D&amp;A sits in the deal</h2>
+<div class="tbl-wrap"><table>
+  <tr><th>Phase</th><th>What the team does</th><th>Deliverables</th></tr>
+  <tr><td>Pre-deal</td><td>Assess overall data quality. Prepare and structure the client's data</td><td>Data diagnostic report, datacube, preliminary analyses</td></tr>
+  <tr><td>Deal</td><td>Enhanced financial DD focused on the <strong>topline</strong>. Value-driver analyses (customers, products). KPIs that support the projections</td><td>VDD analyses, topline &amp; gross-margin analysis, support to TS on P&amp;L and BS, analyses for other streams (investment bank, commercial DD)</td></tr>
+  <tr><td>Post-deal</td><td>Post-transaction help, dynamic dashboards</td><td>Dynamic or static report, datacube</td></tr>
+</table></div>
+<div class="box key"><span class="tag">Must know · outputs (slide 15)</span>
+  <ul>
+    <li><strong>Report / datapack</strong>: (i) topline, (ii) portfolio, (iii) cost structure, (iv) basis of preparation, (v) <strong>input for QoE adjustments</strong> such as a run-rate or a pro forma impact.</li>
+    <li><strong>Datacube</strong>: a clean output database at the right granularity, so stakeholders (often bidders) can run their own analyses.</li>
+    <li><strong>Ad-hoc analyses</strong>: on request of the target, the bank, the commercial DD team, the vendor or a bidder.</li>
+  </ul>
+  <p>D&amp;A also feeds other streams: the investment bank's business plan and information memorandum, investor Q&amp;A, and the financial DD report. Purpose: the same numbers everywhere.</p>
 </div>
 
 <h2 id="which">Which analysis</h2>
@@ -47,16 +84,41 @@
   <tr><td>Is growth price or volume</td><td>PVM</td><td>A bridge</td></tr>
   <tr><td>Is the recurring base healthy</td><td>ARR and NRR</td><td>A snowball bridge</td></tr>
   <tr><td>What a new site will earn once mature</td><td>Run-rate</td><td>One bar in the EBITDA bridge</td></tr>
+  <tr><td>Do a few customers carry the business</td><td>Concentration: top 10 share, Pareto curve</td><td>Cumulative curve or stacked bar by band</td></tr>
+  <tr><td>Do new customer years behave like old ones</td><td>Vintage (cohort) analysis</td><td>Stacked area by vintage</td></tr>
+  <tr><td>Retail: why same-store sales moved</td><td>Tickets × UPT × ASP</td><td>A bridge</td></tr>
   <tr><td>The share of a total</td><td>—</td><td>Stacked bar or doughnut</td></tr>
 </table></div>
-<p>Run-rate, PVM and cohorts are inputs to <strong>adjusted EBITDA</strong> (session 4). Like-for-like is growth of what was already open. It is not an annualisation.</p>
+<p>The <strong>run-rate</strong> (and any pro forma impact) is an input to <strong>adjusted EBITDA</strong> (session 4). PVM, cohorts and concentration explain the trend and support the business plan. Like-for-like is growth of what was already open. It is not an annualisation.</p>
 
-<h2 id="formulas">The four formulas</h2>
+<div class="box key"><span class="tag">Must know · visualisation (slide 14)</span>
+  <p>Five steps: <strong>1</strong> define the context (the objective) → <strong>2</strong> choose the visual → <strong>3</strong> remove clutter → <strong>4</strong> emphasise the key insight (colour, borders, bold) → <strong>5</strong> build a narrative by commenting the key messages.</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>Chart</th><th>Use it to</th></tr>
+    <tr><td>Table</td><td>Show detailed numbers</td></tr>
+    <tr><td>Histogram or line</td><td>Compare distributions, trends over time</td></tr>
+    <tr><td>Bridge</td><td>Show each category's contribution to a change</td></tr>
+    <tr><td>Bubbles</td><td>Find patterns and outliers across several dimensions</td></tr>
+    <tr><td>Doughnut or stacked</td><td>Show the composition of a total</td></tr>
+    <tr><td>Marimekko (Mekko)</td><td>Categories and sub-categories' contributions, two dimensions at once</td></tr>
+  </table></div>
+</div>
+
+<h2 id="formulas">The formulas</h2>
 <div class="box key"><span class="tag">Must know</span>
-  <p class="formula">Churn = lost during the period / opening balance<br>Retention = 1 − churn<br>LTV ≈ annual margin per customer / annual churn</p>
-  <p class="formula">Closing ARR = opening + new + expansion − contraction − churn<br>NRR = (opening + expansion − contraction − churn) / opening</p>
+  <p class="formula">Churn = lost during the period / opening balance<br>Retention = 1 − churn<br>LTV ≈ annual margin per customer / annual churn<br>Customers: closing = opening + new + reactivations − churned</p>
+  <p class="formula">Closing ARR = opening + new + expansion − contraction − churn<br>GRR = (opening − contraction − churn) / opening &nbsp;(never above 100%)<br>NRR = (opening + expansion − contraction − churn) / opening</p>
   <p class="formula">Volume = (Q1 − Q0) × P0<br>Price = (P1 − P0) × Q0<br>Cross = (P1 − P0) × (Q1 − Q0)</p>
+  <p class="formula">Retail: revenue = tickets × UPT × ASP<br>AOV (average basket) = UPT × ASP</p>
+  <p class="formula">Concentration = revenue of the top N customers / total revenue</p>
   <p class="formula">Run-rate adjustment = mature margin − margin actually booked</p>
+</div>
+<div class="box fr"><span class="tag">Français · vocabulaire</span>
+  <ul>
+    <li><strong>Upsell / expansion</strong> = un client existant paie plus. <strong>Downsell / contraction</strong> = il paie moins. <strong>Churn</strong> = il part. <strong>New logo</strong> = nouveau client.</li>
+    <li><strong>GRR</strong> ne compte que les pertes (churn + downsell). <strong>NRR</strong> ajoute l'upsell. Les deux ignorent les nouveaux clients.</li>
+    <li><strong>ASP</strong> = prix moyen par article. <strong>UPT</strong> = nombre d'articles par ticket. <strong>Ticket</strong> = un passage en caisse. <strong>AOV</strong> = panier moyen.</li>
+  </ul>
 </div>
 <div class="box trap"><span class="tag">Traps</span>
   <ul>
@@ -68,7 +130,39 @@
   </ul>
 </div>
 <div class="box fr"><span class="tag">Lecture d'un P&amp;L du slide</span>
-  <p>Ventes 49,9 → 52,8, mais EBITDA 16,4 → 13,1. Le crédit d'impôt recherche passe de 6,1 à 2,1. La croissance du chiffre d'affaires n'explique pas la baisse du résultat. Tu cherches la ligne qui bouge.</p>
+  <p>Ventes 49,9 → 52,8 (+5,8%), mais EBITDA 16,4 → 13,1 (−20,6%). Le crédit d'impôt recherche passe de 6,1 à 2,1 (−65,4%). Marge EBITDA 33,0% → 24,7%, soit −8,2 points. La marge brute bouge peu (88,0% → 87,0%). La croissance du chiffre d'affaires n'explique pas la baisse du résultat. Tu cherches la ligne qui bouge.</p>
+</div>
+
+<h2 id="examples">The four slide examples, with their numbers</h2>
+<div class="box ex"><span class="tag">Example · customer portfolio (slide 16)</span>
+  <ul>
+    <li><strong>Customer bridge</strong>: FY24 7,904 + new 2,376 (+30%) + reactivations 490 (+6%) − churn 1,687 (21%) = FY25 <strong>9,083</strong>, i.e. +1,179 or +14.9%. The 21% splits into churn 14.7% and voluntarily deactivated clients 6.6%.</li>
+    <li><strong>Vintage</strong>: the customer base stacked by year of acquisition, quarter by quarter. It shows whether each new cohort stays.</li>
+    <li><strong>Concentration</strong> (FY25 Pareto curve): 25% of revenue from 64 accounts, 50% from 328, 75% from 1,119, 90% from 2,498. The top 10 share fell from 16.7% (FY24) to 9.5% (FY25): less dependence on a few clients.</li>
+  </ul>
+</div>
+<div class="box ex"><span class="tag">Example · run-rate (slide 17)</span>
+  <p>Goal: how fast a new store, product, site or business unit reaches a normal level of activity and profit. The ramp-up line sits in the adjusted EBITDA bridge, after normalised EBITDA, among the <strong>pro forma adjustments</strong>: €0.5m (FY23), 0.7 (FY24), 2.3 (FY25), 3.8 (FY26 budget). Bridge order on the slide: management EBITDA → [A] accounting → [B] recurrence → [C] normalisation → normalised EBITDA → [D] pro forma → pro forma EBITDA.</p>
+  <p>Hypotheses behind it: a ramp-up period of about <strong>15 months</strong>. A new store first shows a "novelty" spike in growth, then its growth converges with like-for-like stores. That convergence point is maturity.</p>
+</div>
+<div class="box ex"><span class="tag">Example · ARR snowball (slide 18)</span>
+  <p>ARR (excl. MS) FY23 18.1 − churn 0.9 − downsell 0.9 + upsell 4.1 + new logos 4.1 − n.a. 0.5 = FY24 <strong>24.0</strong>. Net growth +€5.9m, +32.7%. <strong>GRR 89.8%</strong>, <strong>NRR 112.7%</strong>. FY25: 31.3, GRR 90.2%, NRR 111.8%, +€7.3m (+30.5%). Recalculating from the rounded table gives about 90% and 112.7%. The slide uses unrounded figures.</p>
+  <p>Second view: NRR quarter by quarter. It peaked at 156.8% in Q3'22 (heavy post-covid upsell), then fell to 77.9% in Q1'24 before recovering to 105.7%.</p>
+</div>
+<div class="box ex"><span class="tag">Example · PVM (slide 19)</span>
+  <p>The split depends on the <strong>business model, the sector and the granularity of data</strong>. There is no single PVM.</p>
+  <ul>
+    <li><strong>Retail</strong>: like-for-like = ASP effect + UPT effect + ticket effect. ASP + UPT = the AOV (basket) effect. FY23 → FY24: ASP +7.1, UPT −5.5 (AOV +1.6), tickets +17.5, so LfL <strong>+19.1m (+37.3%)</strong>. Then openings FY23 +10.2, openings FY24 +20.5, closings and other −1.9. Total <strong>+47.9m (+76.5%)</strong>.</li>
+    <li><strong>B2B</strong>: volume effect = like-for-like customers + new − lost (0.8 + 8.5 − 3.1 = <strong>+6.2m</strong>). Price / mix effect = price + country mix + product mix (+2.0m). Other products −0.2m. Total +7.9m (+17.2%), 46.0 → 53.9.</li>
+  </ul>
+</div>
+<div class="box trap"><span class="tag">Traps</span>
+  <ul>
+    <li>Reactivations are not new customers. In the slide they are a separate bar.</li>
+    <li>Churn of 21% in a customer bridge is not 21% of revenue lost. It counts customers. The ones who left may be small.</li>
+    <li>NRR above 100% with GRR below 100% is normal: upsell more than covers the losses.</li>
+    <li>In retail, more tickets and a smaller basket can still mean growth. Read each bar.</li>
+  </ul>
 </div>
 
 <h2 id="selftest">Self-test</h2>
@@ -76,6 +170,12 @@
 <details><summary>Order of work, and why transform is the risky step.</summary><div>Extract, transform, load, reconcile, then the chart. Transform changes the data. Without a trail you cannot defend the number.</div></details>
 <details><summary>Where do new logos go?</summary><div>Inside closing ARR. Outside NRR.</div></details>
 <details><summary>Run-rate versus like-for-like.</summary><div>Run-rate replaces a partial immature period with the mature margin. Like-for-like compares only what was open in both periods, and does not annualise.</div></details>
+<details><summary>GRR versus NRR. Which one can exceed 100%?</summary><div>GRR = (opening − downsell − churn) / opening. It only counts losses, so it is at most 100%. NRR adds upsell, so it can exceed 100% (112.7% on the slide). Neither includes new logos.</div></details>
+<details><summary>What is in a datapack, and what is a datacube?</summary><div>Datapack: topline, portfolio, cost structure, basis of preparation, input for QoE adjustments (run-rate, pro forma). Datacube: a clean database at the right granularity so others (bidders, the bank) can run their own cuts.</div></details>
+<details><summary>Pre-deal deliverables of the D&amp;A team.</summary><div>Data diagnostic report, datacube, preliminary set of analyses. The first job is to assess data quality and structure the data.</div></details>
+<details><summary>The five data-modelling steps.</summary><div>Define granularity → map and classify dimensions → calculate KPIs → build relationships and aggregations → reconcile the output.</div></details>
+<details><summary>Bubble chart or Marimekko: what for?</summary><div>Bubbles: patterns and outliers across several dimensions. Marimekko: the contribution of categories and sub-categories, with both axes in % (e.g. market share by segment and by player).</div></details>
+<details><summary>Where does the run-rate sit in the slide's EBITDA bridge?</summary><div>After normalised EBITDA, in the pro forma adjustments [D], leading to pro forma EBITDA. It is also listed as an "input for QoE adjustments" in the datapack.</div></details>
 </div>
 
 <h2 id="exercises">Short numericals</h2>
@@ -149,6 +249,74 @@
           <li>Standard : volume (90−100)×10 = −100. Prix (11−10)×100 = +100. Croisé (11−10)×(90−100) = −10. Somme −10, ce qui colle à 1 000 → 990.</li>
           <li>Premium : volume (40−20)×30 = +600. Prix 0. Croisé 0.</li>
           <li>Total : volume +500, prix +100, croisé −10. Somme +590. Le cœur a perdu du volume. La croissance vient des unités premium, pas d'une hausse de prix du produit standard.</li>
+        </ol>
+      </div>
+      <div class="box key"><span class="tag">Going further · isolate the mix</span>
+        <p>The +500 "volume" above hides a mix effect. Split it at the total level:</p>
+        <ol>
+          <li>Old average price = 1,600 / 120 units = 13.33. Pure volume = (130 − 120) × 13.33 = <strong>+133</strong>.</li>
+          <li>New quantities at old prices = 90×10 + 40×30 = 2,100. Mix = 2,100 − 1,600 − 133 = <strong>+367</strong>. That is the shift towards premium.</li>
+          <li>Price on this year's quantities = 2,190 − 2,100 = <strong>+90</strong> (the cross term is included here).</li>
+        </ol>
+        <p>Check: 133 + 367 + 90 = 590. With this convention there is no separate cross term. Say which convention you use.</p>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 4</span><h3>The slide's own bridges: customers, ARR, GRR</h3></div>
+  <div class="exo-body">
+    <p>Customer count: opening 7,904. New 2,376. Reactivations 490. Churned 1,687.<br>ARR (€m): opening 18.1. Churn 0.9. Downsell 0.9. Upsell 4.1. New logos 4.1. Other (n.a.) −0.5.</p>
+    <ol>
+      <li>Closing customers, customer churn rate, growth in customers.</li>
+      <li>Closing ARR, GRR, NRR, ARR growth.</li>
+      <li>One sentence for the buyer.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>Customers <strong>9,083</strong>, churn <strong>21.3%</strong>, growth <strong>+14.9%</strong>. ARR <strong>24.0</strong>, GRR <strong>≈90%</strong>, NRR <strong>112.7%</strong>, growth <strong>+32.6%</strong>. The existing base loses about a tenth of its ARR each year, but upsell more than covers it. Growth does not depend only on new logos.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Clients : 7 904 + 2 376 + 490 − 1 687 = <strong>9 083</strong>. Churn = 1 687 / 7 904 (ouverture) = <strong>21,3%</strong>. Croissance = 1 179 / 7 904 = <strong>14,9%</strong>.</li>
+          <li>ARR : 18,1 − 0,9 − 0,9 + 4,1 + 4,1 − 0,5 = <strong>24,0</strong>.</li>
+          <li>GRR = (18,1 − 0,9 − 0,9) / 18,1 = 16,3 / 18,1 = <strong>90,1%</strong>. Le slide affiche 89,8% car il calcule sur les chiffres non arrondis. À l'examen, tu gardes ton calcul.</li>
+          <li>NRR = (16,3 + 4,1) / 18,1 = 20,4 / 18,1 = <strong>112,7%</strong>. Pas de new logos dedans.</li>
+          <li>Croissance ARR = (24,0 − 18,1) / 18,1 = 5,9 / 18,1 = <strong>32,6%</strong> (le slide dit 32,7%, arrondi).</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 5</span><h3>Retail: tickets, UPT, ASP</h3></div>
+  <div class="exo-body">
+    <div class="tbl-wrap"><table>
+      <tr><th>Like-for-like stores</th><th class="num">Last year</th><th class="num">This year</th></tr>
+      <tr><td>Tickets</td><td class="num">100,000</td><td class="num">110,000</td></tr>
+      <tr><td>UPT (items per ticket)</td><td class="num">2.0</td><td class="num">1.9</td></tr>
+      <tr><td>ASP (€ per item)</td><td class="num">25</td><td class="num">27</td></tr>
+    </table></div>
+    <p>A new store, opened this year, also made €0.4m.</p>
+    <ol>
+      <li>Like-for-like revenue both years, and the LfL growth.</li>
+      <li>Split the LfL change into ticket, UPT and ASP effects. Give the AOV effect.</li>
+      <li>Total growth including the opening.</li>
+    </ol>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>LfL 5.000m → 5.643m, <strong>+0.643m (+12.9%)</strong>. Tickets <strong>+500k</strong>, UPT <strong>−275k</strong>, ASP <strong>+418k</strong>. AOV effect <strong>+143k</strong>. Total with the opening <strong>+1.043m (+20.9%)</strong>. Footfall carries the growth. Customers buy fewer items but pay more for each.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>CA = tickets × UPT × ASP. Avant : 100 000 × 2,0 × 25 = 5 000 000. Après : 110 000 × 1,9 × 27 = 5 643 000. Écart +643 000, soit 12,9%.</li>
+          <li>Tu changes un facteur à la fois, dans l'ordre tickets → UPT → ASP. Tickets = (110 000 − 100 000) × 2,0 × 25 = <strong>+500 000</strong>.</li>
+          <li>UPT = 110 000 × (1,9 − 2,0) × 25 = <strong>−275 000</strong> (nouveaux tickets, ancien prix).</li>
+          <li>ASP = 110 000 × 1,9 × (27 − 25) = <strong>+418 000</strong> (tout au nouveau). Somme : 500 − 275 + 418 = 643. Ça tombe juste, pas de terme croisé avec cette méthode.</li>
+          <li>Panier moyen (AOV) : 2,0 × 25 = 50 → 1,9 × 27 = 51,3. Effet AOV = UPT + ASP = −275 + 418 = <strong>+143 000</strong> (= 110 000 × 1,3).</li>
+          <li>Le nouveau magasin n'est pas dans le LfL. Il s'ajoute à part : 643 000 + 400 000 = 1 043 000, soit <strong>20,9%</strong> de 5,0m.</li>
         </ol>
       </div>
     </div></details>

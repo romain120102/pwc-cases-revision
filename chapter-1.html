@@ -42,6 +42,26 @@
 <figcaption>Residual goodwill in the correction is 76.</figcaption>
 </figure>
 
+<h2 id="steps">Three steps, and the goodwill trade-off</h2>
+<div class="box key"><span class="tag">Must know · slide "Main steps of the PPA"</span>
+  <ol>
+    <li><strong>Understand the transaction</strong>: deal rationale, business model, value drivers, <strong>measure the price</strong> (% acquired, earn-out), market research (press, PPA benchmarks).</li>
+    <li><strong>Allocate the price</strong>: identify intangibles (and other assets/liabilities), pick a method per asset, compute fair values, estimate <strong>remaining useful lives</strong>, anticipate the P&amp;L impact.</li>
+    <li><strong>Goodwill and financial statements</strong>: compute and <strong>rationalise</strong> residual goodwill, reasonableness cross-checks, documentation, auditor review, <strong>allocate goodwill to CGUs</strong>.</li>
+  </ol>
+  <p>Every step involves the acquirer's <strong>management and auditors</strong>.</p>
+</div>
+<div class="tbl-wrap"><table>
+  <tr><th>Accounting strategy</th><th>Lower goodwill / more intangibles</th><th>Higher goodwill / fewer intangibles</th></tr>
+  <tr><td>Amortisation</td><td class="minus">Higher</td><td class="plus">Lower</td></tr>
+  <tr><td>Impairment risk</td><td class="plus">Lower</td><td class="minus">Higher</td></tr>
+  <tr><td>Impairment tests</td><td>Less time-consuming and costly</td><td>More time-consuming and costly</td></tr>
+  <tr><td>Net profit volatility</td><td>Limited</td><td>Higher risk of volatility</td></tr>
+</table></div>
+<div class="box fr"><span class="tag">Français</span>
+  <p>Plus tu identifies d'actifs, plus tu amortis (résultat plus bas mais régulier). Plus tu laisses en goodwill, moins tu amortis, mais un jour une dépréciation peut tomber d'un coup : résultat volatil.</p>
+</div>
+
 <h2 id="price">The price to allocate</h2>
 <div class="box key"><span class="tag">Must know</span>
   <ul>
@@ -52,7 +72,7 @@
   </ul>
 </div>
 <div class="box trap"><span class="tag">Trap</span>
-  <p>If the earn-out pays people for staying and working, it is a <strong>salary after the deal</strong>, not part of the price. In Colrate the €54m stays in the price: former shareholders, and the hurdle is an EBITDA target.</p>
+  <p>If the earn-out pays people for staying and working, it is a <strong>salary after the deal</strong>, not part of the price. The slide's three tests: <strong>presence condition</strong> (must they still be employed?), <strong>amount</strong>, and their <strong>level of remuneration</strong> (is their normal pay already at market?). In Colrate the €54m goes to 5 key managers who are former shareholders, no presence condition is stated, the hurdle is an EBITDA target: the correction keeps it in the price.</p>
 </div>
 
 <h2 id="wacc">WACC</h2>
@@ -72,7 +92,8 @@
 
 <h2 id="irr">IRR, and one year of free cash flow</h2>
 <div class="box key"><span class="tag">Must know</span>
-  <p>The IRR is the rate that makes the DCF equity value <strong>equal to the price</strong>. <strong>Buyer-specific synergies stay out</strong> (fair value is a market-participant value). Colrate choices: 5.82%, 7.75%, <strong>9.12%</strong>. Pick <strong>9.12%</strong>. It is above the 7% WACC, so the plan covers the cost of capital at this price.</p>
+  <p>The IRR is the rate that makes the DCF equity value <strong>equal to the price</strong>. <strong>Buyer-specific synergies stay out</strong> (fair value is a market-participant value). Colrate choices: 5.82%, 7.75%, <strong>9.12%</strong>. Pick <strong>9.12%</strong>. It is above the 7% WACC, so the plan covers the cost of capital at this price. The slide's reading: comparing IRR and WACC tells you about the <strong>intrinsic risk of the business plan</strong> (IRR well above WACC = the plan may be optimistic/risky, or the price low). The IRR is then the <strong>reference rate for valuing intangibles</strong>, adjusted up or down for each asset's specific risk.</p>
+  <p class="formula">Enterprise value (DCF at IRR) − net debt − provisions = equity value = price<br>Colrate: 918.6 − 216.2 − 55.2 = <span class="hl">647.2</span> (goal seek on the rate → 9.12%)</p>
   <p class="formula">FCF = NOPAT + depreciation − capex − ΔNWC<br>NOPAT = (EBITDA − depreciation) × (1 − tax)<br>NWC / sales stays at the normative year: 173 / 1,050 = <span class="hl">16.5%</span></p>
 </div>
 <div class="box ex"><span class="tag">Colrate · N+1, the only year you rebuild by hand</span>
@@ -88,7 +109,7 @@
     <tr><td>− Rise in NWC</td><td class="num">(12.36)</td></tr>
     <tr class="total"><td>Free cash flow</td><td class="num">33.61</td></tr>
   </table></div>
-  <p>ΔNWC = 16.48% × (1,125 − 1,050) = 12.36. In the terminal year only, capex = 2.7% of sales. Terminal value = grown FCF / (rate − 2%), discounted with the same mid-year factor as N+5. Mid-year factor = 1 / (1+r)<sup>n−0.5</sup>. Using 1 year instead of 0.5 for the first year is acceptable if you stay consistent.</p>
+  <p>ΔNWC = 16.48% × (1,125 − 1,050) = 12.36. In the terminal year only, capex = 2.7% of sales and depreciation = capex. Terminal value = grown FCF / (rate − 2%), discounted with the same mid-year factor as N+5. Mid-year factor = 1 / (1+r)<sup>n−0.5</sup>. Using 1 year instead of 0.5 for the first year is acceptable if you stay consistent.</p>
 </div>
 
 <h2 id="identify">What leaves goodwill, and how you value it</h2>
@@ -101,13 +122,70 @@
     <tr><td>Customer relationships</td><td>Excess earnings, after contributory charges and an attrition rate</td><td>Named, but no FV given, so not in the arithmetic</td></tr>
     <tr><td>Internal software</td><td>Replacement cost</td><td>1 year. Still recognised even if the buyer will replace it</td></tr>
     <tr><td>Workforce, general know-how</td><td>Not identifiable</td><td>Stays inside goodwill</td></tr>
+    <tr><td>Inventory, tangible fixed assets</td><td>To consider for revaluation (Ex. 1c)</td><td>No fair value given in the case → stay at book</td></tr>
   </table></div>
+  <p><strong>Four IFRS 3 families</strong> (know one example of each):</p>
+  <ul>
+    <li><strong>Marketing</strong>: trademarks, trade names, internet domain names.</li>
+    <li><strong>Customer</strong>: customer lists, order backlog, customer contracts and relationships (even non-contractual).</li>
+    <li><strong>Contract</strong>: licences, royalty agreements, supply/service contracts, leases, franchises, permits, broadcast rights.</li>
+    <li><strong>Technology</strong>: patented and unpatented technology, software, databases, trade secrets (formulas, recipes).</li>
+  </ul>
+  <p>By industry: consumer goods/luxury → <strong>brands</strong>, know-how, customer and supplier contracts. Banking → core deposits, customer relationships. Healthcare → patents, product rights. Media → copyrights, broadcast licences. Telecom → licences, installed base.</p>
 </div>
 <div class="box trap"><span class="tag">Trap</span>
   <p>Do not value the software at zero because the buyer wants their own ERP. Intention can shorten the life. It does not set the market price. Deferred tax on a step-up is <strong>not</strong> in the Colrate correction. Add it only if the question mentions tax.</p>
 </div>
 <div class="box fr"><span class="tag">Relief from royalty, en une ligne</span>
   <p>Ventes de la marque × taux de marché × (1 − impôt), actualisé au WACC (milieu d'année). Si la marque est perpétuelle : valeur terminale = redevance après impôt de l'année d'après / (WACC − croissance).</p>
+</div>
+
+<h2 id="approaches">Fair value and the three approaches</h2>
+<div class="box key"><span class="tag">Must know · IFRS 13</span>
+  <p><strong>Fair value</strong> = "the price that would be received to sell an asset or paid to transfer a liability in an <strong>orderly transaction</strong> between <strong>market participants</strong> at the <strong>measurement date</strong>". Hypothetical market buyer: the acquirer's <strong>own intentions and specific synergies are ignored</strong>.</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>Approach</th><th>Value =</th><th>When</th></tr>
+    <tr><td>Market</td><td>Multiples or prices of comparable asset transactions</td><td><strong>Rare</strong> for intangibles (few true comparables). Exceptions: websites, licences, trademarks</td></tr>
+    <tr><td>Income</td><td>PV of earnings attributable to the asset, or of costs avoided by owning it</td><td><strong>Most common</strong> for intangibles. Two methods: <strong>relief from royalty</strong> and <strong>excess profit</strong></td></tr>
+    <tr><td>Cost</td><td>Reproduction / replacement cost, minus depreciation and obsolescence</td><td>Assets that <strong>do not generate cash flows directly</strong>: internal software, machinery. Hard for old assets (costs untraceable)</td></tr>
+  </table></div>
+</div>
+<div class="box key"><span class="tag">Must know · relief from royalty, 5 steps</span>
+  <ol>
+    <li>Forecast sales generated by the asset (brand or technology).</li>
+    <li>Find an arm's-length royalty rate (comparable brands, adjusted for brand strength).</li>
+    <li>Royalty = rate × sales, over the asset's life (definite or indefinite).</li>
+    <li>Deduct income tax.</li>
+    <li>Discount the after-tax royalties. Slide example: sales 74 growing 2%, rate 3%, discount 8.5% → brand <strong>26.9</strong> (7.1 explicit + 19.8 terminal).</li>
+  </ol>
+</div>
+<div class="box key"><span class="tag">Must know · excess profit (MEEM), for customer relationships</span>
+  <p class="formula">Sales of existing customers × survival after attrition<br>× EBIT margin − tax on EBIT = NOPAT<br>− contributory asset charges (tangibles, working capital, <span class="hl">workforce</span>)<br>= excess profit → discount → × TAB factor = fair value</p>
+  <ul>
+    <li><strong>Attrition</strong>: each year a share of existing customers leaves (20% in the slide). New customers are excluded: they belong to goodwill.</li>
+    <li><strong>Contributory asset charges (CAC)</strong>: a fair return on every other asset that helps produce the cash flows. The workforce is charged here even though it is not recognised as an asset.</li>
+    <li><strong>TAB (tax amortisation benefit)</strong>: a buyer of the asset alone could amortise it for tax and save tax. Fair value includes that saving. Slide: 45.9 × <strong>1.25</strong> = <strong>57.4</strong>.</li>
+    <li>Useful life: the period that captures <strong>≥ 90% of the PV of excess profits</strong> (8 years in the slide).</li>
+  </ul>
+</div>
+<div class="box trap"><span class="tag">Trap</span>
+  <p>Royalty method → brands and technology. Excess profit → the asset that drives the business (customers). Cost → internal software. A CAC is deducted <strong>after tax</strong>, from NOPAT, not from sales.</p>
+</div>
+
+<h2 id="lives">Useful lives, goodwill, impairment</h2>
+<div class="box key"><span class="tag">Must know</span>
+  <div class="tbl-wrap"><table>
+    <tr><th>Type</th><th>P&amp;L</th></tr>
+    <tr><td>Goodwill</td><td rowspan="2">No amortisation, but <strong>impairment test at least once a year</strong></td></tr>
+    <tr><td>Intangible, indefinite life (often brands)</td></tr>
+    <tr><td>Intangible, finite life (patents, customers, software)</td><td>Amortised over the residual useful life</td></tr>
+  </table></div>
+  <p><strong>Useful-life factors</strong> (IFRS): expected usage, product life cycles, obsolescence (technical, commercial), industry stability and demand, competitors' actions, maintenance spending needed, <strong>legal or contractual limits</strong> (expiry of patents, leases).</p>
+  <p><strong>Rationalise goodwill</strong>: it should be explainable as (1) specific <strong>synergies paid</strong>, (2) expected business improvement and development, (3) assets not recognised apart (know-how, <strong>workforce</strong>). In the summary slide, the identified assets carry the stand-alone value; the synergies sit in goodwill.</p>
+  <p><strong>Impairment test</strong>: all assets, goodwill included, are allocated to <strong>CGUs</strong>. Test at least yearly for goodwill and indefinite-life intangibles, <strong>and additionally whenever there is a triggering event</strong> (indication of impairment).</p>
+</div>
+<div class="box fr"><span class="tag">Français</span>
+  <p>Goodwill et marque à durée indéfinie : pas d'amortissement, mais test chaque année (et en plus dès qu'un indice de perte apparaît). Brevet, clients, logiciel : amortis. Le goodwill doit pouvoir s'expliquer : synergies payées, croissance attendue, savoir-faire et équipes.</p>
 </div>
 
 <h2 id="colrate">Colrate, the numbers</h2>
@@ -152,6 +230,10 @@
 <details><summary>Colrate price, WACC, IRR?</summary><div>647.2 = 600 + 54/1.07². WACC 6.93% → 7%. IRR 9.12%, above the WACC. Synergies out. Costs out.</div></details>
 <details><summary>Which two royalty comps, brand, goodwill, N+1 charge?</summary><div>Aquabreath 4.5% and Signel 5.5% → 5%. Brand 285.8. Goodwill 76.4. N+1 charge 15 (patents 5 + software 10).</div></details>
 <details><summary>What stays inside the 76, and why is the software not zero?</summary><div>Workforce and know-how. The buyer's ERP plan does not set fair value. It can set a short life.</div></details>
+<details><summary>Three approaches, and which one for brand, customers, internal software?</summary><div>Market (rare for intangibles), income (most common), cost. Brand → relief from royalty. Customers → excess profit with attrition, CAC and TAB. Internal software → cost (replacement cost less obsolescence).</div></details>
+<details><summary>What does a CAC charge, and what is the TAB?</summary><div>CAC = fair return on the other assets used (tangibles, NWC, workforce), deducted from NOPAT. TAB = tax saving from amortising the asset, added to fair value (slide: × 1.25).</div></details>
+<details><summary>When is goodwill tested, and where?</summary><div>At CGU level. At least once a year (also indefinite-life intangibles) and additionally on a triggering event. Never amortised.</div></details>
+<details><summary>More intangibles, less goodwill: consequences?</summary><div>Higher amortisation, lower impairment risk, cheaper impairment tests, less volatile net profit.</div></details>
 </div>
 
 <h2 id="exercises">Short numericals</h2>
@@ -196,6 +278,27 @@
           <li>Tu gardes les deux comps du même produit et de la même zone. (4% + 6%) / 2 = <strong>5%</strong>. Tu jettes le mauvais produit et le mauvais pays, comme OralF et Yazuku.</li>
           <li>100 × 5% = 5. Après impôt : 5 × 0,75 = <strong>3,75</strong>. Oublier l'impôt est l'erreur classique. Milieu d'année : √1,07 ≈ 1,034. 3,75 / 1,034 = <strong>3,63</strong>.</li>
           <li>EBIT = 40 − 10 = 30. Impôt = 7,5. NOPAT = 22,5. Tu rajoutes la dotation 10, tu retires le capex 14 et la hausse de BFR. ΔBFR = 10% × (230 − 200) = <strong>3</strong>. FCF = 22,5 + 10 − 14 − 3 = <strong>15,5</strong>.</li>
+        </ol>
+      </div>
+    </div></details>
+  </div>
+</article>
+
+<article class="exo">
+  <div class="exo-head"><span class="n">EX 3</span><h3>One excess-profit year, TAB, and a step acquisition</h3></div>
+  <div class="exo-body">
+    <p><strong>A.</strong> Existing customers would buy <strong>€200m</strong> next year before attrition. Attrition <strong>20%</strong> (apply it once). EBIT margin <strong>15%</strong>. Tax <strong>25%</strong>. Contributory charges: tangible assets <strong>2% of sales</strong>, workforce <strong>€1.8m</strong>. Discount <strong>10%</strong>, mid-year. Compute next year's discounted excess profit.</p>
+    <p><strong>B.</strong> Summing all years gives discounted excess profits of <strong>€50m</strong>. TAB factor <strong>1.2</strong>. Fair value of the customer relationship?</p>
+    <p><strong>C.</strong> A buyer already holds 20% of a target (fair value <strong>€30m</strong>). It buys another 60% for <strong>€120m</strong> cash and takes control. The 20% non-controlling interest is worth <strong>€40m</strong>. Deal fees <strong>€3m</strong>. Book net assets <strong>€100m</strong>, identified intangibles <strong>€50m</strong>. Consideration and goodwill?</p>
+    <details><summary>Correction and how to get there</summary><div>
+      <div class="box ex"><span class="tag">Answer</span>
+        <p>A. Excess profit <strong>13.0</strong>, discounted <strong>12.4</strong>. B. Fair value <strong>60</strong>. C. Consideration <strong>190</strong>, goodwill <strong>40</strong>.</p>
+      </div>
+      <div class="box fr"><span class="tag">Méthode</span>
+        <ol>
+          <li>Ventes après attrition = 200 × 0,8 = 160. EBIT = 15% × 160 = 24. Impôt 25% = 6, NOPAT = 18. Charges contributives = 2% × 160 = 3,2 + 1,8 = 5. Excess profit = 18 − 5 = <strong>13</strong>. Milieu d'année : 13 / √1,10 = 13 / 1,0488 = <strong>12,4</strong>. Les CAC se retirent après impôt, du NOPAT.</li>
+          <li>50 × 1,2 = <strong>60</strong>. Le TAB ajoute l'économie d'impôt liée à l'amortissement fiscal de l'actif.</li>
+          <li>Prix total = part déjà détenue à sa juste valeur 30 + prix payé 120 + intérêts minoritaires 40 = <strong>190</strong>. Les 3 de frais : en charges. Excédent = 190 − 100 = 90. Goodwill = 90 − 50 = <strong>40</strong>.</li>
         </ol>
       </div>
     </div></details>

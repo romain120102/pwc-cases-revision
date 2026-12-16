@@ -23,6 +23,7 @@
 <h2 id="s1">S1 · Colrate PPA</h2>
 <p class="formula">Ke = 1.5% + 0.90 × 6.5% + 1% = 8.35%<br>Kd after tax = (1.5% + 2.1%) × (1 − 25.9%) = 2.67%<br>WACC = 8.35% × 75% + 2.67% × 25% = 6.93% → <span class="hl">7%</span><br>Price = 600 + 54 / 1.07² = 600 + 47.2 = <span class="hl">647.2</span> &nbsp;(N+2 EBITDA 120 ≥ 115, so probability 100%, 2 years)<br>FCF = NOPAT + depreciation − capex − ΔNWC &nbsp;·&nbsp; NWC/sales = 173/1,050 = 16.5%<br>IRR to pick: <span class="hl">9.12%</span>, above the WACC. Synergies stay out.<br>Royalty 5% (Aquabreath 4.5 and Signel 5.5 only). Brand <span class="hl">285.8</span>. Goodwill <span class="hl">76.4</span>.<br>N+1 extra charge 15 (patents 5 + software 10). Brands 0. EBIT 80.9 → 65.9.</p>
 <p>Identifiable = legal/contractual <strong>or</strong> separable. Workforce stays in goodwill. Buyer's plan does not set fair value. Acquisition costs are expensed. Methods: brand = royalty, customers = excess earnings, internal software = cost.</p>
+<p>3 PPA steps: price (incl. earn-out at fair value) → identify and value assets at fair value (IFRS 13: exit price between market participants) → goodwill = residual. 3 approaches: market, cost, income. Excess earnings = after-tax profit − contributory charges, with attrition. TAB = tax saving from amortising the asset, adds value. Goodwill: no amortisation, yearly impairment test at CGU level.</p>
 
 <h2 id="s2">S2 · US GAAP vs IFRS</h2>
 <div class="tbl-wrap"><table>
@@ -42,8 +43,8 @@
 <p>Six development tests: feasible, intended, usable or saleable, probable benefits, resources, measurable.</p>
 
 <h2 id="s3">S3 · Data</h2>
-<p class="formula">Churn = lost / opening &nbsp;·&nbsp; Retention = 1 − churn &nbsp;·&nbsp; LTV ≈ annual margin / churn<br>Closing ARR = opening + new + expansion − contraction − churn<br>NRR = (opening + expansion − contraction − churn) / opening &nbsp;·&nbsp; new logos are out<br>Volume = (Q1−Q0)×P0 &nbsp;·&nbsp; Price = (P1−P0)×Q0 &nbsp;·&nbsp; Cross = (P1−P0)×(Q1−Q0)<br>Run-rate adjustment = mature margin − margin actually booked</p>
-<p>Order of work: extract → transform (keep a trail) → one flat file and a star model → reconcile to the accounts → then the chart. Alteryx / Power Query prepare. Power Pivot models. Excel / Power BI show. Run-rate and PVM are inputs to adjusted EBITDA. Like-for-like is not an annualisation.</p>
+<p class="formula">Churn = lost / opening &nbsp;·&nbsp; Retention = 1 − churn &nbsp;·&nbsp; LTV ≈ annual margin / churn<br>Closing ARR = opening + new + expansion − contraction − churn<br>GRR = (opening − contraction − churn) / opening, never above 100%<br>NRR = (opening + expansion − contraction − churn) / opening &nbsp;·&nbsp; new logos are out<br>Volume = (Q1−Q0)×P0 &nbsp;·&nbsp; Price = (P1−P0)×Q0 &nbsp;·&nbsp; Cross = (P1−P0)×(Q1−Q0)<br>Run-rate adjustment = mature margin − margin actually booked</p>
+<p>Order of work: extract → transform (keep a trail) → one flat file and a star model → reconcile to the accounts → then the chart. Alteryx / Power Query prepare. Power Pivot models. Excel / Power BI show. Only run-rate / pro forma feed adjusted EBITDA. PVM, cohorts, concentration explain the trend. Outputs: datapack, datacube. Like-for-like is not an annualisation.</p>
 
 <h2 id="s4">S4 · Due diligence and KM</h2>
 <p>Three EBITDA buckets: <strong>accounting</strong> (policy, error, cut-off, item booked in the wrong place), <strong>recurrence</strong> (will not happen again), <strong>sustainability</strong> (scope: full year, disposal, lost customer, new law). QoE is judgement.</p>
@@ -52,8 +53,8 @@
 <div class="tbl-wrap"><table>
   <tr><th>KM</th><th>Do this</th></tr>
   <tr><td>Prime Macron</td><td>Add back only the excess over a normal bonus, in the year it was booked</td></tr>
-  <tr><td>DPO 90 vs 60</td><td>Debt-like. Excess payables = balance × (1 − 60/90)</td></tr>
-  <tr><td>Factoring €2m, with recourse</td><td>Receivables back into debt. Fees out of EBITDA</td></tr>
+  <tr><td>DPO 90 vs 60</td><td>WC normalisation at 60 days (or debt-like, never both). Excess payables = balance × (1 − 60/90)</td></tr>
+  <tr><td>Factoring €2m, with recourse</td><td>€2m back into receivables (WC), €2m financing = debt. Fees out of EBITDA</td></tr>
   <tr><td>CFO recruitment €50k</td><td>Add back the fee, not the salary</td></tr>
   <tr><td>Pension €250k off BS</td><td>Debt-like. Do not also keep the full annual cost in EBITDA</td></tr>
   <tr><td>Tax loss, one year</td><td>Cash-like, discounted, only if that entity can use it</td></tr>
@@ -62,8 +63,8 @@
   <tr><td>CVAE €70k in tax</td><td>Buy-side: into EBITDA, minus</td></tr>
   <tr><td>Fire, cost 2, insurance 5</td><td>EBITDA −3 net</td></tr>
   <tr><td>Licence €50k, product dying</td><td>Add back the fee and remove the product margin</td></tr>
-  <tr><td>NEY, 30 Sept, EBITDA 2</td><td>+2 × 8/12 = +1.33, and pro forma the old years</td></tr>
-  <tr><td>Restructuring 2, half cash</td><td>Add back the expense if one-off. Unpaid cash is debt-like, not both</td></tr>
+  <tr><td>NEY, 30 Sept, EBITDA 2</td><td>Correction: +2 × 8/12 = +1.33 (strictly 9 months missing = 1.5: write the method). Pro forma the old years</td></tr>
+  <tr><td>Restructuring 2, half cash</td><td>Add back the expense if one-off, AND the unpaid cash (max 1) is debt-like. Double count = leaving it in EBITDA and also in debt</td></tr>
 </table></div>
 
 <h2 id="hour">How to spend the hour</h2>
